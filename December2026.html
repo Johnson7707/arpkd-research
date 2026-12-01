@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DFRD9LSV4M"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -24,699 +23,352 @@
     --text: #1a1a2e;
     --amber: #b45309;
     --lightamber: #fffbeb;
+    --red: #8B0000;
+    --purple: #7B2C8A;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Georgia', serif;
-    color: var(--text);
-    background: #fff;
-    line-height: 1.7;
-    font-size: 16px;
-  }
-
-  /* TOP NAV */
-  nav {
-    background: var(--navy);
-    padding: 12px 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 200;
-  }
+  body { font-family: 'Georgia', serif; color: var(--text); background: #fff; line-height: 1.7; font-size: 16px; padding-left: 220px; }
+  nav { background: var(--navy); padding: 12px 40px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 200; }
   nav .nav-title { color: #fff; font-size: 13px; letter-spacing: 0.05em; font-family: 'Arial', sans-serif; }
-  nav a {
-    color: #a8c4e0;
-    text-decoration: none;
-    font-size: 13px;
-    font-family: 'Arial', sans-serif;
-    padding: 6px 14px;
-    border: 1px solid #a8c4e0;
-    border-radius: 3px;
-    transition: all 0.2s;
-  }
+  nav a { color: #a8c4e0; text-decoration: none; font-size: 13px; font-family: 'Arial', sans-serif; padding: 6px 14px; border: 1px solid #a8c4e0; border-radius: 3px; transition: all 0.2s; }
   nav a:hover { background: #a8c4e0; color: var(--navy); }
-
-  /* SIDEBAR NAV */
-  #sidebar {
-    width: 220px;
-    background: var(--navy);
-    position: fixed;
-    top: 45px;
-    left: 0;
-    height: calc(100vh - 45px);
-    overflow-y: auto;
-    z-index: 100;
-    padding: 20px 14px;
-    box-sizing: border-box;
-  }
-  #sidebar .sb-title {
-    font-family: 'Arial', sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,.45);
-    margin-bottom: 14px;
-    line-height: 1.4;
-  }
-  #sidebar .sb-section {
-    font-family: 'Arial', sans-serif;
-    font-size: 10px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,.35);
-    padding: 10px 0 4px;
-  }
-  #sidebar a {
-    display: block;
-    color: rgba(255,255,255,.8);
-    text-decoration: none;
-    font-family: 'Arial', sans-serif;
-    font-size: 13px;
-    padding: 5px 0 5px 10px;
-    border-left: 2px solid transparent;
-    margin-left: -10px;
-    transition: all .15s;
-    line-height: 1.35;
-  }
-  #sidebar a:hover, #sidebar a.active {
-    color: #fff;
-    border-left-color: #E87722;
-  }
+  #sidebar { width: 220px; background: var(--navy); position: fixed; top: 45px; left: 0; height: calc(100vh - 45px); overflow-y: auto; z-index: 100; padding: 20px 14px; }
+  #sidebar .sb-title { font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: 14px; line-height: 1.4; }
+  #sidebar .sb-section { font-family: 'Arial', sans-serif; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); padding: 10px 0 4px; }
+  #sidebar a { display: block; color: rgba(255,255,255,.8); text-decoration: none; font-family: 'Arial', sans-serif; font-size: 13px; padding: 5px 0 5px 10px; border-left: 2px solid transparent; margin-left: -10px; transition: all .15s; line-height: 1.35; }
+  #sidebar a:hover, #sidebar a.active { color: #fff; border-left-color: #E87722; }
   #sidebar .sb-sep { height: 1px; background: rgba(255,255,255,.12); margin: 10px 0; }
-
-  /* LAYOUT WITH SIDEBAR */
-  body { padding-left: 220px; }
-  .container { max-width: 820px; margin: 0 auto; padding: 0 32px; }
-
-  @media (max-width: 860px) {
-    #sidebar { display: none; }
-    body { padding-left: 0; }
-  }
-
-  /* WIP BANNER */
-  .wip-banner {
-    background: var(--lightamber);
-    border-bottom: 2px solid #d97706;
-    padding: 12px 40px;
-    text-align: center;
-    font-family: 'Arial', sans-serif;
-    font-size: 14px;
-    color: var(--amber);
-  }
-  .wip-banner strong { color: #92400e; }
-
-  /* HEADER */
-  header {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
-    color: white;
-    padding: 60px 40px 50px;
-    text-align: center;
-  }
-  header .issue-label {
-    font-family: 'Arial', sans-serif;
-    font-size: 11px;
-    letter-spacing: 0.15em;
-    color: #a8c4e0;
-    margin-bottom: 18px;
-    text-transform: uppercase;
-  }
+  .container { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 860px) { #sidebar { display: none; } body { padding-left: 0; } }
+  header { background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color: white; padding: 60px 40px 50px; text-align: center; }
+  header .issue-label { font-family: 'Arial', sans-serif; font-size: 11px; letter-spacing: 0.15em; color: #a8c4e0; margin-bottom: 18px; text-transform: uppercase; }
   header h1 { font-size: 32px; font-weight: normal; line-height: 1.3; max-width: 700px; margin: 0 auto 16px; }
   header .meta { font-family: 'Arial', sans-serif; font-size: 13px; color: #a8c4e0; margin-top: 12px; }
   header .stats { display: flex; justify-content: center; gap: 40px; margin-top: 36px; flex-wrap: wrap; }
   header .stat { text-align: center; }
   header .stat .num { font-size: 36px; font-weight: bold; color: #fff; line-height: 1; }
   header .stat .label { font-family: 'Arial', sans-serif; font-size: 11px; color: #a8c4e0; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.08em; }
-
-  /* LAYOUT */
-  .container { max-width: 860px; margin: 0 auto; padding: 0 32px; }
-
-  /* SECTION HEADERS */
-  .section-header {
-    border-left: 4px solid var(--blue);
-    padding: 6px 0 6px 16px;
-    margin: 52px 0 24px;
-  }
+  .section-header { border-left: 4px solid var(--blue); padding: 6px 0 6px 16px; margin: 52px 0 24px; }
   .section-header .section-num { font-family: 'Arial', sans-serif; font-size: 11px; color: var(--blue); letter-spacing: 0.1em; text-transform: uppercase; }
   .section-header h2 { font-size: 22px; font-weight: normal; color: var(--navy); margin-top: 4px; }
-
-  /* FIELD GROUPS */
-  .field-group {
-    background: var(--navy);
-    color: white;
-    padding: 8px 16px;
-    font-family: 'Arial', sans-serif;
-    font-size: 13px;
-    font-weight: bold;
-    margin: 28px 0 12px;
-    letter-spacing: 0.04em;
-  }
-
-  /* QUESTIONS */
-  .question { padding: 10px 14px; margin: 6px 0; border-left: 3px solid var(--border); font-size: 15px; }
-  .question .q-label { font-family: 'Arial', sans-serif; font-weight: bold; color: var(--blue); font-size: 13px; }
-  .question.answered {
-    background: var(--lightgreen);
-    border-left-color: var(--green);
-    padding: 16px;
-    border-radius: 0 4px 4px 0;
-    margin: 12px 0;
-  }
-  .question.answered .q-label { color: var(--green); }
-  .answered-content { margin-top: 10px; font-size: 14px; color: #333; line-height: 1.65; }
-  .answered-content .attribution { font-family: 'Arial', sans-serif; font-weight: bold; font-size: 13px; color: var(--green); margin-bottom: 6px; }
-  .answered-content blockquote { font-style: italic; border-left: 2px solid var(--green); padding-left: 12px; margin: 8px 0; color: #444; }
-
-  /* FINDING CARDS */
-  .finding-card {
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 20px;
-    margin: 12px 0;
-  }
+  .field-group { background: var(--navy); color: white; padding: 8px 16px; font-family: 'Arial', sans-serif; font-size: 13px; font-weight: bold; margin: 28px 0 12px; letter-spacing: 0.04em; }
+  .finding-card { border: 1px solid var(--border); border-radius: 4px; padding: 20px; margin: 12px 0; }
   .finding-card h4 { color: var(--navy); font-size: 16px; margin-bottom: 8px; }
-  .finding-card p { font-size: 14px; color: #444; line-height: 1.6; }
+  .finding-card p { font-size: 14px; color: #444; line-height: 1.6; margin-top: 8px; }
   .finding-card .links { margin-top: 10px; font-size: 13px; font-family: 'Arial', sans-serif; }
-  .finding-card.pending {
-    border-color: #d97706;
-    background: var(--lightamber);
-  }
-  .finding-card.pending h4 { color: #92400e; }
-
-  /* PLACEHOLDER */
-  .placeholder {
-    border: 2px dashed var(--border);
-    border-radius: 4px;
-    padding: 28px;
-    margin: 12px 0;
-    text-align: center;
-    color: var(--grey);
-    font-family: 'Arial', sans-serif;
-    font-size: 14px;
-  }
-  .placeholder .ph-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #aaa; margin-bottom: 8px; }
-
-  /* LINKS */
-  a { color: var(--blue); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .cite { font-size: 13px; font-family: 'Arial', sans-serif; }
-
-  /* FUNDING TABLE */
+  .intro-box { background: var(--lightgrey); border-left: 4px solid var(--blue); padding: 20px 24px; margin: 28px 0; font-size: 15px; line-height: 1.7; }
   .funding-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 16px 0; }
   .funding-table th { background: var(--blue); color: white; padding: 9px 12px; text-align: left; font-family: 'Arial', sans-serif; font-weight: bold; font-size: 12px; }
   .funding-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
   .funding-table tr:nth-child(even) td { background: var(--lightgrey); }
   .funding-table .urgent { color: #b91c1c; font-weight: bold; }
-
-  /* RESEARCHER */
   .researcher { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
   .researcher .r-name { font-weight: bold; color: var(--navy); }
-  .researcher .r-title { font-size: 12px; color: var(--grey); font-family: 'Arial', sans-serif; font-style: italic; margin-top: 2px; }
-  .researcher .r-inst { font-size: 13px; color: var(--grey); }
   .researcher .r-note { font-size: 12px; color: var(--green); font-family: 'Arial', sans-serif; font-style: italic; margin-top: 3px; }
-
-  /* COLLAB BOX */
   .collab-box { background: var(--lightgrey); border: 1px solid var(--border); border-radius: 4px; padding: 24px; margin: 16px 0; font-size: 14px; color: var(--grey); font-style: italic; }
-
-  /* INTRO */
-  .intro-box { background: var(--lightgrey); border-left: 4px solid var(--blue); padding: 20px 24px; margin: 28px 0; font-size: 15px; line-height: 1.7; }
-
-  /* DIVIDER */
   hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
-
-  /* FOOTER */
   footer { background: var(--navy); color: #a8c4e0; text-align: center; padding: 36px 40px; margin-top: 60px; font-family: 'Arial', sans-serif; font-size: 12px; line-height: 1.8; }
   footer a { color: #a8c4e0; }
-
-  /* LAST UPDATED */
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
   .last-updated { text-align: right; font-family: 'Arial', sans-serif; font-size: 12px; color: #aaa; font-style: italic; margin-top: 8px; }
-
+  .badge { display:inline-block; color:#fff; font-size:11px; padding:2px 8px; border-radius:4px; margin-left:8px; font-family:Arial,sans-serif; vertical-align:middle; }
+  a[id], section[id], h2[id] { scroll-margin-top: 52px; }
   @media (max-width: 600px) {
-    header { padding: 40px 20px; }
-    header h1 { font-size: 24px; }
-    .container { padding: 0 16px; }
-    nav { padding: 10px 16px; flex-direction: column; gap: 8px; }
-    header .stats { gap: 24px; }
-    .funding-table { font-size: 11px; }
-  }
-
-  /* Scroll offset for sticky nav */
-  a[id], section[id], h2[id] {
-    scroll-margin-top: 52px;
+    header { padding: 40px 20px; } header h1 { font-size: 24px; }
+    .container { padding: 0 16px; } nav { padding: 10px 16px; flex-direction: column; gap: 8px; }
+    header .stats { gap: 24px; } .funding-table { font-size: 11px; }
   }
 </style>
 </head>
 
-<!-- NAVIGATION -->
 <nav>
   <span class="nav-title">ARPKD Research Network · Issue 5 · December 2026</span>
   <a href="https://johnson7707.github.io/arpkd-research">Research Document →</a>
 </nav>
 
-<!-- SIDEBAR -->
 <div id="sidebar">
-  <div class="sb-title">December 2026<br>Issue 5 · In Progress</div>
-
-  <div class="sb-section">Key Findings by Field</div>
-  <a href="#findings-framework">📌 All Findings</a>
+  <div class="sb-title">December 2026<br>Issue 5 · December 1, 2026</div>
+  <div class="sb-section">Findings by Field</div>
   <a href="#f-molecular">🧬 Molecular Biology</a>
-  <a href="#f-gutliver">🦠 Gut-Liver Axis</a>
   <a href="#f-genetherapy">🧪 Gene Therapy</a>
-  <a href="#f-clinical">🏥 Clinical &amp; Biomarkers</a>
-  <a href="#f-organoids">🔬 Organoids &amp; Models</a>
+  <a href="#f-clinical">🏥 Clinical</a>
+  <a href="#f-portal">🩸 Portal Hypertension</a>
+  <a href="#f-organoids">🔬 Organoids &amp; Chips</a>
   <a href="#f-therapeutics">💊 Therapeutics</a>
-
+  <a href="#f-safety">⚠️ Safety Flags</a>
+  <a href="#f-framework">📌 Framework</a>
   <div class="sb-sep"></div>
   <div class="sb-section">This Issue</div>
-  <a href="#clarifications">Clarifications to Issue 3</a>
-  <a href="#funding">Funding Landscape</a>
-  <a href="#questions">Open Questions</a>
-  <a href="#network">Researchers (71)</a>
-
+  <a href="#funding">Funding Opportunities</a>
+  <a href="#network">Network Updates</a>
   <div class="sb-sep"></div>
-  <a href="https://johnson7707.github.io/arpkd-research/October2026.html">← Issue 3 (October)</a>
-</div>
-
-<!-- WIP BANNER -->
-<div class="wip-banner">
-  <strong>🔄 Issue 5 is being compiled throughout November 2026.</strong> This page updates as new findings are added. Final version sends December 1, 2026. <a href="mailto:nathaniel_johnson@yahoo.com" style="color:var(--amber);font-weight:bold;">Subscribe to be notified when finalized →</a>
+  <a href="https://johnson7707.github.io/arpkd-research/November2026.html">← Issue 4 (November)</a>
 </div>
 
 <header>
-  <div class="issue-label">December 2026 · Issue 5 · In Progress</div>
+  <div class="issue-label">December 2026 · Issue 5</div>
   <h1>ARPKD Research Network Newsletter</h1>
   <div class="meta">Nathan &amp; Flora Johnson &nbsp;·&nbsp; nathaniel_johnson@yahoo.com &nbsp;·&nbsp; Sent monthly</div>
   <div class="stats">
-    <div class="stat"><div class="num">71</div><div class="label">Investigators</div></div>
-    <div class="stat"><div class="num">13</div><div class="label">Countries</div></div>
-    <div class="stat"><div class="num" id="findings-count">42</div><div class="label">Findings This Month</div></div>
-    <div class="stat"><div class="num" id="days-count">29</div><div class="label">Days Until Send</div></div>
+    <div class="stat"><div class="num">68</div><div class="label">Investigators</div></div>
+    <div class="stat"><div class="num">14</div><div class="label">Countries</div></div>
+    <div class="stat"><div class="num">42</div><div class="label">Findings This Month</div></div>
+    <div class="stat"><div class="num">5</div><div class="label">Researcher Replies</div></div>
   </div>
 </header>
 
 <div class="container">
 
-  <div class="last-updated">Last updated: November 23, 2026 · 33 findings · Nov 23 additions: Goggolidou AlphaFold2 limitations paper (newsletter permission granted; collaborates with both structural groups; SEA domain next stage), Minoxidil/cilium-autophagy axis (Cell Stem Cell 2024; FDA-approved drug reduces PKD xenograft cysts), MCP-1 negative in ARPKD (Nusrat review — CXCL9/CXCR3 confirmed as dominant axis, not MCP-1) · Session Nov 14-19 additions: Iowa adult ARPKD cohort (hepatic findings universal, 50% eGFR≥60), Prime editing first-in-human (Wilson disease/Prime Medicine Oct 2026), Liang/Tam metformin→LGR5 cholangiocyte regeneration (MedComm Nov 12), CXCL9 reverse zonation + AMG-487 portal pressure reduction (Ma/Hilscher Mayo 2025), Kp-OMV Klebsiella biliary senescence (J Extracell Vesicles Nov 2026), cardiac-hepatic congestion in ARPKD (echocardiographic screening recommendation), IL17A/PKHD1 218 kb bystander safety for CRISPRa, CDK1/Wnt double-edged risk in biliary disease, Lutolf tubular biliary organoid-on-chip (EPFL, 45-day stable primary cilia), SGLT2 three-mechanism safety update + KDIGO 2025, Yönem 2006 CHF multiorgan/OPV/cholangiocarcinoma, Buettner O-mannosylation fibrocystin IPT domains fourth mechanism class. Network: Wells (Penn, ARPKD fibrosis confirmed), Hilscher + Habash (Mayo CXCL9/FALD), Hansmann (Hannover PAH-liver), Lutolf (EPFL biliary chip), Keaveny + Sokol (Mayo adult CHF).</div>
+<div class="last-updated">December 1, 2026 · 42 findings · v7.54 · Framework: johnson7707.github.io/arpkd-research</div>
 
-  <div class="intro-box">
-    Our names are Nathan and Flora Johnson. We are the parents of a child with ARPKD-CHF. This newsletter tracks research developments across hepatology, biliary biology, gene therapy, organoid modeling, and genetics. It is sent to 71 investigators across 13 countries on the first of each month. This page is a live preview of Issue 5 — updated throughout November as new findings are logged.
-  </div>
+<div class="intro-box">
+  Our names are Nathan and Flora Johnson. We are the parents of a child with ARPKD-congenital hepatic fibrosis. This newsletter tracks research across hepatology, biliary biology, gene therapy, organoid modeling, and genetics relevant to ARPKD. It is sent to 68 investigators across 14 countries on the first of each month. Issue 5 covers November 2026, with 42 findings across six fields. Five researchers replied this month: Sayer (Newcastle), Chandler (UCL), Wells (Penn), Goggolidou (Wolverhampton), and Melum (Oslo).
+</div>
 
-  <!-- ALL FINDINGS ANCHOR -->
-  <a id="findings-framework"></a>
+<!-- MOLECULAR BIOLOGY -->
+<a id="f-molecular"></a>
+<div class="field-group">🧬 MOLECULAR BIOLOGY &amp; VARIANT CLASSIFICATION</div>
 
-  <a id="clarifications"></a>
-  <div class="finding-card">
-    <h4>Note from Issue 4 (November 2026) <span style="display:inline-block;background:var(--amber,#b7791f);color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">NOTE · Nov 2, 2026</span></h4>
-    <p><strong>November 2026 newsletter sent November 2, 2026</strong> to 71 investigators across 13 countries. November's four findings: (1) Cockburn/Burgmaier/Liebau preprint — fibrocystin destabilization as predominant pathogenic mechanism; FOLDX classifier for 563 PKHD1 VUSs; (2) Pillai/Sayer et al. CSBJ — first complete fibrocystin molecular architecture; AA 2625-4074 carries HR 4.39 for hepatic complications; (3) Huang et al. UREC method — non-invasive urine RNA for PKHD1 VUS reclassification; (4) Wehn ARegPKD thesis — 118 transplanted patients, cholangitis as leading indication.</p>
-    <p><strong>Network update:</strong> John Sayer (Newcastle, co-corresponding on Pillai et al.) replied October 28 — will cite Cockburn preprint in Pillai paper proofs; Sayer + Liebau previously worked on ARPKD ASOs but found limited alleles to target; Sayer now exploring PKHD1 enhancer manipulation as therapeutic strategy. Jennie Chandler (UCL GOS ICH) auto-replied November 2 — returns November 4, full scientific reply to September 18 email pending. 13 outreach emails sent October 27, 2026.</p>
-    <p><strong>November 13, 2026 session update:</strong> Sayer's press release patient perspective piece (198 words) drafted and ready to send. Pillai et al. CSBJ 2026 (complete PKHD1 architecture, published November 12, 2026) fully analyzed — His3124Tyr is in PbH1-like domain between PbH1-9 and new PbH1-10 (3141-3162); Met3642Ile in SEA domain (pLDDT 60.65, excluded from Pillai's analysis — consistent with Cockburn). Ana C. Onuchic-Whitford (BCH/Harvard/Broad/BWH) identified as new network contact — daughter of Luiz Onuchic (original PKHD1 discoverer), co-author on Pillai paper. Michel Chonchol (CU Anschutz) identified as new contact — PI of empagliflozin ADPKD Phase 2 (Seliger et al., JASN Oct 24, 2026) which showed unexpected kidney volume increase. Meritxell Huch (MPI-CBG, huch@mpi-cbg.de) active network contact — human assembloid Nature 2026 confirmed as "Nature 2026" publication. Christian Hanna (Mayo) is RAFT trial co-author — October 2 follow-up overdue. Cockburn 3-week follow-up email drafted.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>⭐⭐ FINDING — Complete PKHD1 molecular architecture published: serpentine model confirmed, three genotype-phenotype zones, destabilisation predicts kidney failure (p&lt;0.005) but NOT hepatic complications (p=0.27), SEA domain excluded from stability analysis. <span class="badge" style="background:var(--navy);">⭐⭐ FINDING · Nov 12, 2026</span></h4>
+  <p>Pillai N, Puntambekar S, Onuchic-Whitford AC, Sampson MG, Onuchic JN, Sayer JA et al. "Molecular architecture of fibrocystin and genotype-phenotype correlations in autosomal recessive polycystic kidney disease." <em>Comput Struct Biotechnol J</em> 35(1):0261, November 12, 2026. DOI: 10.34133/csbj.0261. The peer-reviewed fibrocystin structural paper: 108 × 36 × 8 nm serpentine model, 7 ectodomain zones, three genotype-phenotype zones. ΔΔGfold predicts kidney failure (HR 0.92 per kcal/mol, p&lt;0.005) but NOT hepatic complications (p=0.27) — confirming that biliary disease does not follow protein-dose response. His3124Tyr sits in Zone 3, the high-hepatic-risk zone (HR 4.39, p=0.02). The SEA domain (location of Met3642Ile) has pLDDT 60.65 — explicitly excluded from stability-based classification. Functional assays remain the only valid route for SEA-domain variants.</p>
+  <div class="links"><a href="https://doi.org/10.34133/csbj.0261" target="_blank">CSBJ →</a></div>
+</div>
 
-  <a id="f-molecular"></a>
-  <h2 style="position:absolute;visibility:hidden;height:0;margin:0;padding:0;" aria-hidden="true">🧬 Molecular Biology &amp; Biliary Cascade</h2>
-  <div class="field-group">🧬 MOLECULAR BIOLOGY &amp; BILIARY CASCADE</div>
+<div class="finding-card" style="border-left:5px solid var(--red);">
+  <h4>⭐ FINDING — First published proof that PKHD1 missense variants can disrupt splicing rather than change amino acids: c.6682G&gt;C at the last nucleotide of exon 40 causes complete exon skipping, undetected by all standard bioinformatics tools. Functional assay is now mandated for this variant class. <span class="badge" style="background:var(--red);">⭐ FINDING · Nov 20, 2026</span></h4>
+  <p>"A novel PKHD1 missense variant disrupting splicing in a fetus with Caroli disease." <em>Gene</em> 1011:150340, November 20, 2026. DOI: 10.1016/j.gene.2026.150340. PMID: 42551719. c.6682G&gt;C (p.Glu2228Gln) at the last nucleotide of PKHD1 exon 40 — predicted by all standard classifiers as a simple amino acid substitution. Minigene assay confirmed complete exon 40 skipping (192-nucleotide in-frame deletion from the β-barrel domain). AlphaFold 3 modeling predicts structural instability. The authors conclude: functional analysis is mandatory for PKHD1 missense variants at the last nucleotide of any exon. <strong>Direct implication for ASO therapy design:</strong> last-nucleotide missense variants are a systematically missed class of splice-switching targets. Sayer (Newcastle) and Liebau (Cologne/Aachen) reported difficulty finding PKHD1 ASO targets in their previous collaboration — this paper may explain why. This variant class can be queried systematically against the PKHD1 database.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.gene.2026.150340" target="_blank">Gene →</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42551719/" target="_blank">PubMed →</a></div>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #7B2C8A;">
-    <h4>⭐ FINDING — Collagen I is an active instructor of cholangiocyte specification and tubulogenesis: excess collagen I in ARPKD-CHF may drive abnormal ductal plate formation as a developmental feedback loop. <span style="display:inline-block;background:#7B2C8A;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐ FINDING · Nov 2, 2026</span></h4>
-    <p><strong>Source:</strong> Thelwall IG, Morell CM, Dziedzicka D, Cabriales L, Hodgson A, Roos FJM, Elfari L, <strong>Vallier L</strong>, Chalut KJ. "Mechanical signalling through collagen I regulates cholangiocyte specification and tubulogenesis during liver development." <em>Development</em> 2026. <a href="https://doi.org/10.1101/2025.01.22.633528" target="_blank">Preprint: bioRxiv 2025.01.22.633528</a>. Vallier lab (Charité Berlin) + Chalut lab (Cambridge). <strong>Ludovic Vallier is on this newsletter's distribution list.</strong></p>
-    <p><strong>What they did:</strong> Used StemBond hydrogels — collagen I-coated at varying stiffnesses — to investigate the influence of the ECM microenvironment on cholangiocyte differentiation from hiPSCs. Found that collagen I strongly promotes cholangiocyte specification (KRT19+) independently of matrix stiffness. Identified integrin α2β1 (ITGα2β1) as the primary mechanoreceptor co-localizing with cholangiocyte marker KRT19. Showed that inhibiting ITGα2β1-collagen I binding during tubulogenesis produces aberrant bile duct tube formation. <strong>First demonstration that collagen type I is essential for both biliary epithelial cell fate choice and morphogenesis.</strong></p>
-    <p><strong>⭐ ARPKD-CHF developmental feedback loop:</strong> In ARPKD-CHF, FPC loss → excess collagen I production via CTGF/TGF-β cascade → elevated periportal collagen I → abnormal bias toward cholangiocyte specification in liver progenitors → defective biliary tubulogenesis = ductal plate malformation. Collagen I excess in ARPKD-CHF may actively worsen ductal plate malformation by misguiding progenitor fate decisions — independently of FPC's direct effects on primary cilia signaling. This is a new mechanistic connection linking fibrotic ECM remodeling to developmental biliary pathology.</p>
-    <p><strong>Connection to existing framework:</strong> Waddell/Boulter 2026 (Dis Model Mech): ECM primary defect in CHF is laminin/collagen IV LOSS; Yasoshima 2009 (J Pathol): basement membrane degraded in human CHF and Caroli disease by plasminogen/tPA overexpression. Now add: collagen I excess (fibrotic component) may simultaneously promote abnormal cholangiocyte fate specification via ITGα2β1. Two arms of the ECM story — loss of BM collagen IV AND gain of interstitial collagen I — both pathogenic by different mechanisms.</p>
-    <p><strong>⚠️ Limits:</strong> hiPSC-derived model only. Not tested in Pkhd1-deficient cholangiocytes or ARPKD liver tissue. Developmental interpretation extrapolated from a stem cell differentiation model. Whether excess collagen I in an already-formed fibrotic ARPKD-CHF liver continues to misdirect any remaining progenitors is unknown.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--green);">
+  <h4>FINDING — FPC protein contains TMEM2 (cell-surface hyaluronidase) structural homology in its G8/PbH1 domains: FPC loss may impair HA degradation on cholangiocyte surfaces, providing a molecular mechanism for periportal HA accumulation and disproportionate portal hypertension. <span class="badge" style="background:var(--green);">FINDING · Nov 23, 2026</span></h4>
+  <p>Gulati A, Caldovic L, Guay-Woodford LM. "Fibrocystin/polyductin (FPC): new functional insights into ARPKD pathogenesis revealed by informatics, comparative genomics, and model systems." <em>Pediatr Nephrol</em> 2026. DOI: 10.1007/s00467-025-07129-x. PMC13424714. The paper notes FPC contains two novel G8 domains followed by parallel beta-helix 1 (PbH1) repeats — the same domain configuration as TMEM2, a confirmed cell-surface hyaluronidase. The authors propose the FPC-NTD "may have hyaluronidase-like activity as well as a carbohydrate-binding function." If confirmed, FPC normally helps degrade hyaluronic acid (HA) on the cholangiocyte surface — and FPC loss impairs this clearance, causing HA accumulation in the periportal matrix. This provides a molecular mechanism for the Wells lab unpublished observation (see Clinical section). <strong>⚠️ Caveat: hyaluronidase activity is a structural inference from TMEM2 homology — not experimentally confirmed for FPC.</strong></p>
+  <div class="links"><a href="https://doi.org/10.1007/s00467-025-07129-x" target="_blank">Pediatr Nephrol →</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13424714/" target="_blank">PMC →</a></div>
+</div>
 
-  <!-- PILLAI et al. CSBJ 2026 -->
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>⭐⭐ FINDING — Complete PKHD1 molecular architecture: serpentine model, three genotype-phenotype zones, new domains (C6 cassette, Glu-binding motifs, PbH1 10/11), SEA domain too disordered to evaluate Met3642Ile by stability methods. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐⭐ FINDING · Nov 12, 2026</span></h4>
-    <p><strong>Source:</strong> Pillai JP, Puntambekar SN, <strong>Onuchic-Whitford AC</strong>, Ferreira F, Sampson MG, Onuchic LF, <strong>Sayer JA</strong>. "Autosomal Recessive Polycystic Kidney Disease: The Complete Molecular Architecture for the PKHD1 Gene and Its Protein." <em>Comput Struct Biotechnol J.</em> 2026;35(1):Article 0261. DOI: <a href="https://doi.org/10.34133/csbj.0261" target="_blank">10.34133/csbj.0261</a>. Published November 12, 2026. Boston Children's Hospital / Harvard / Broad / BWH / University of São Paulo / Newcastle. <strong>John Sayer is on this newsletter's distribution list.</strong></p>
-    <p><strong>Structural model:</strong> AlphaFold 3 serpentine model of fibrocystin (overall pLDDT 73.59; dimensions 108nm × 36nm × 8nm). Confirms established domains; identifies four new elements: (1) <strong>C6 cassette</strong> (AA 547-722) — 6 conserved cysteines forming disulfide linkages, galactose-binding domain superfamily (E = 6.19×10⁻²⁶), immediately downstream of PA14; (2) <strong>Glu-binding motifs</strong> (6 E-X-E sites, AA 1805-1895) — surface-exposed, proposed protein-protein interaction sites at IPT12/G8-1 boundary; (3) <strong>PbH1 10 and 11</strong> (AA 3141-3162 and 3163-3184) — two additional PbH1 repeats not in original 2002 description; (4) β-sandwich (AA 3409-3556) between PbH1-11 and SEA. SEA domain pLDDT = 60.65 — lowest confidence of any domain.</p>
-    <p><strong>Three genotype-phenotype zones (Cox proportional-hazards model, 304 ARegPKD patients, Burgmaier 2021 cohort):</strong></p>
-    <ul style="font-size:14px;color:#444;margin:8px 0 8px 20px;line-height:1.7;">
-      <li>Zone 1 (AA 709-1837): Surface-exposed variants → HR 0.19-0.20 for kidney failure (p &lt; 0.005) — kidney protective</li>
-      <li>Zone 2 (AA 1838-2624): Least destabilizing (mean ΔΔG, p = 0.12 vs other classes) → protective hepatic phenotype</li>
-      <li>Zone 3 (AA 2625-4074): G8-2/PbH1 + TM + CTT → <strong>HR 4.39 (95% CI 1.21-4.39, p = 0.02) for hepatic complications</strong></li>
-    </ul>
-    <p><strong>⭐ Direct relevance:</strong> Both variants in Zone 3. His3124Tyr (AA 3124) falls in the PbH1-like domain between PbH1-9 (ends AA 3108) and newly named PbH1-10 (begins AA 3141) — analogous case study p.A3207T (same region) has ΔΔG = -1.57 kcal/mol, significant destabilization. Met3642Ile (AA 3642) is in SEA domain (pLDDT 60.65) — Pillai explicitly excluded variants on residues with pLDDT &lt; 70, so Met3642Ile was not analyzed by stability methods. This is the third independent confirmation (after Cockburn and Pillai) that the SEA domain loop is structurally too uncertain for stability-based pathogenicity evaluation.</p>
-    <p><strong>⚠️ Important caveat from the paper:</strong> The genotype-phenotype zone correlations do not survive Bonferroni correction for multiple comparisons (Table S1). They are hypothesis-generating, not statistically validated prognostic thresholds. The paper acknowledges this explicitly. ΔΔG predicts kidney failure (p &lt; 0.005) but not portal hypertension (p = 0.08) or hepatic complications (p = 0.27) after adjustment.</p>
-    <p><strong>New contact:</strong> Ana C. Onuchic-Whitford (BCH/Harvard Medical School/Broad Institute/BWH) — daughter of Luiz Onuchic (original PKHD1 discoverer, 2002), trained nephrologist, co-author. Not yet in network. Matthew G. Sampson (BCH/Harvard/Broad) — not yet in network.</p>
-    <p><strong>Note:</strong> This paper (Nov 12) joins Cockburn/Bannell (bioRxiv, Oct 20) and a Frontiers in Molecular Biosciences survey (Nov 3, DOI: 10.3389/fmolb.2026.1877678) — three independent fibrocystin structural papers in three weeks, all using AlphaFold 3. The two primary papers (Cockburn and Pillai) do not cite each other. Sayer confirmed he will add the Cockburn citation in Pillai paper proofs.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--blue);">
+  <h4>FINDING — O-mannosylation of fibrocystin by TMEM260 at IPT domains: a fourth pathogenic mechanism class for PKHD1 missense variants; L1407R abolishes O-mannosylation and explains SHDRA renal phenotype. <span class="badge" style="background:var(--blue);">FINDING · Sep 22, 2026</span></h4>
+  <p>Kaynert J, Buettner FFR, et al. "O-mannosylation of fibrocystin and fibrocystin-L expands TMEM260 sequon selectivity and provides a potential link to the renal and auditory phenotypes of SHDRA." <em>bioRxiv</em>, September 2026. DOI: 10.64898/2026.09.21.753134. ⚠️ Preprint — not yet peer-reviewed. Fibrocystin is O-mannosylated by TMEM260 at multiple IPT domains. The ARPKD-associated variant L1407R removes O-mannosylation at an adjacent threonine in IPT9. This establishes O-mannosylation disruption as a fourth pathogenic mechanism class: (1) folding destabilization; (2) S1 cleavage disruption; (3) exon skipping; (4) O-mannosylation loss. His3124Tyr and Met3642Ile are not in IPT domains — this mechanism does not directly apply to Gianna's variants, but the classification framework is relevant to any VUS evaluation.</p>
+  <div class="links"><a href="https://doi.org/10.64898/2026.09.21.753134" target="_blank">bioRxiv →</a></div>
+</div>
 
-  <!-- TNFRSF12A/TWEAK -->
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>⭐ FINDING — TNFRSF12A/TWEAK identified as druggable biliary fibrosis target: FN14 antagonism suppresses cholangiocyte-driven periportal fibrosis in biliary atresia model. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · 2024</span></h4>
-    <p><strong>Source:</strong> Xiao MH et al. "Integrative single-cell and spatial transcriptomic analyses identify a pathogenic cholangiocyte niche and TNFRSF12A as therapeutic target for biliary atresia." <em>Hepatology.</em> DOI: <a href="https://doi.org/10.1097/HEP.0000000000001064" target="_blank">10.1097/HEP.0000000000001064</a>. PMID: 39178365.</p>
-    <p><strong>What they found:</strong> Integrated scRNA-seq (12 liver tissues) + spatial transcriptomics (4 sections) in biliary atresia. Identified a cholangiocyte-enriched spatial niche with activated HSCs, portal fibroblasts, TREM2+ macrophages, and macrovascular endothelial cells. TNFSF12-TNFRSF12A (TWEAK-FN14) was the dominant signal driving the fibroinflammatory cholangiocyte phenotype. Genetic ablation or FN14 blockade suppressed liver injury, inflammation, and bile duct disease in mouse model. Human biliary organoids from BA patients expressed higher CCL2 in response to TWEAK stimulation, promoting monocyte chemotaxis via CCL2-CCR2.</p>
-    <p><strong>ARPKD-CHF relevance:</strong> TWEAK → FN14 → non-canonical NF-κB → HSC activation + portal fibroblast activation + ductular reaction = periportal fibrosis. This is the inflammatory amplification node of ARPKD-CHF already in the framework (NF-κB node). The cholangiocyte niche described — surrounded by activated HSCs, portal fibroblasts, and TREM2+ macrophages — is an almost exact description of the ARPKD-CHF portal triad. FN14 antagonism with L524-0366 reduced BA model fibrosis. No ARPKD-CHF testing exists.</p>
-    <p><strong>Framework note:</strong> Adds a specific, druggable upstream ligand-receptor pair (TWEAK/FN14) to the existing NF-κB node. Existing antagonist (L524-0366) is a research compound; clinical-stage FN14 antibodies exist in oncology pipeline.</p>
-  </div>
+<!-- GENE THERAPY -->
+<a id="f-genetherapy"></a>
+<div class="field-group">🧪 GENE THERAPY &amp; BASE EDITING</div>
 
-  <!-- YAP/TAZ/CTGF in fibrocystin deficiency -->
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — CTGF explicitly named as the YAP/TAZ effector in fibrocystin deficiency; senolytic and senomorphic approaches to cholangiocyte SASP in cholangiopathies reviewed. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 5, 2026</span></h4>
-    <p><strong>Source:</strong> Frontiers in Pediatrics. DOI: <a href="https://doi.org/10.3389/fped.2026.1928268" target="_blank">10.3389/fped.2026.1928268</a>. Published November 5, 2026.</p>
-    <p><strong>Key statement:</strong> "In cholangiocytes, fibrocystin deficiency leads to dysregulation of the Hippo signalling pathway, promoting YAP/TAZ nuclear translocation and upregulating CTGF expression, thereby directly driving periportal fibrogenesis." This is the first explicit published statement naming CTGF (CCN2, Connective Tissue Growth Factor) as the specific downstream effector of YAP/TAZ in fibrocystin-deficient cholangiocytes.</p>
-    <p><strong>ARPKD-CHF relevance:</strong> CTGF is a well-validated pro-fibrotic mediator and the target of pamrevlumab (FG-3019, Roche) — a clinical-stage anti-CTGF monoclonal antibody in Phase 3 for IPF and pancreatic cancer. The YAP/TAZ node is established in the ARPKD-CHF framework; CTGF as the specific effector adds a clinically tractable downstream target. The framework also contains a 2019 iPSC-CHF paper (Journal of Hepatology) that independently confirmed: loss of fibrocystin → IL-8 → CTGF → cholangiocyte proliferation + fibrosis in human PKHD1-KO cells, with elevated IL-8 and CTGF confirmed in CHF patient liver samples.</p>
-    <p><strong>SASP note:</strong> The paper also reviews cholangiocyte senescence and SASP (senescence-associated secretory phenotype) in cholangiopathies, identifying IFIT3 (interferon-induced protein with tetratricopeptide repeats 3) as a key SASP regulator in PBC senescent bile duct cells — IFIT3 expression correlated with cholangitis activity and inadequate UDCA response. Whether IFIT3 is elevated in ARPKD-CHF senescent cholangiocytes is an open gap question.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>⭐ FINDING — First peer-reviewed human liver biopsy confirms in vivo adenine base editing: 54–57% allele correction at the DNA level in AATD patient, no off-target effects, no bystander edits. Same chemistry as His3124Tyr (c.9370C&gt;T) correction in PKHD1. <span class="badge" style="background:var(--navy);">⭐ FINDING · Nov 2, 2026</span></h4>
+  <p>"Liver Biopsy Confirms Precise and Efficient Correction of SERPINA1 After in vivo Base Editing in a Patient with Alpha-1 Antitrypsin Deficiency." <em>J Hepatol</em>, November 2, 2026. Hannover Medical School / Shanghai. BEAM-302 (Beam Therapeutics, LNP-delivered adenine base editor targeting SERPINA1 Z mutation). Percutaneous liver biopsy under ultrasound. 54% (Sanger) and 57% (Illumina) gene correction at the DNA level — no bystander edits, no off-target effects, no hepatic inflammation. D-PAS staining confirmed reduced AAT aggregate burden. <strong>Direct connection to PKHD1 Track A:</strong> BEAM-302 targets c.1096G&gt;A (p.Glu342Lys) — an A→G correction on the antisense strand via adenine base editor. His3124Tyr (c.9370C&gt;T) requires identical editing chemistry: an A→G correction on the antisense strand. Combined with Pillai et al.'s finding that biliary disease severity does not follow protein dosage (p=0.27), this efficiency level may be sufficient for the ARPKD-CHF hepatic phenotype. The investigators stated plans to adapt the platform for other hereditary liver disorders by 2027.</p>
+  <div class="links"><a href="https://www.eurekalert.org/news-releases/1150159" target="_blank">EurekAlert →</a></div>
+</div>
 
-  <!-- P2X7-NLRP3 scaffold model upgrade -->
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — P2X7 is a scaffold for NLRP3 (not merely an ion channel): costunolide binds P2X7 extracellular domain (Kd = 3.08 μM, human) and blocks assembly; clinical-stage P2X7 antagonists JNJ-54175446 and JNJ-55308942 in Phase 2. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">NODE UPGRADE · Nov 2026</span></h4>
-    <p><strong>Source:</strong> Zhang F, Wang Q, Li T et al. "Costunolide-Mediated Modulation of the P2X7–NLRP3 Complex Suppresses Oligodendrocyte Precursor Cell Pyroptosis and Rescues Perinatal White Matter Injury." <em>CNS Neurosci Ther.</em> 2026;32:e71263. DOI: <a href="https://doi.org/10.1002/cns.71263" target="_blank">10.1002/cns.71263</a>. Qingdao University.</p>
-    <p><strong>Mechanistic upgrade to existing framework node:</strong> P2X7-NLRP3 is confirmed in the ARPKD kidney (Arkhipov 2019: P2rx7 KO attenuates cyst growth in PCK rat). This neuroscience paper establishes that P2X7 physically scaffolds NLRP3 at the plasma membrane — a "receptor-anchored inflammasome assembly" model confirmed by reciprocal Co-IP. The ionic signaling (K⁺ efflux, Ca²⁺ influx) is secondary to the protein-protein interaction. Costunolide (sesquiterpene lactone): Kd = 3.08 μM to human P2X7 extracellular ATP-binding domain (SPR confirmed). Suppresses the full Caspase-1/GSDMD/IL-1β axis at 5 mg/kg in vivo. P2rx7 KO rats used here are the same CRISPR/Cas9 model from the ARPKD kidney literature (cited as reference [30] in this paper).</p>
-    <p><strong>Clinical translation:</strong> CNS-penetrant P2X7 antagonist JNJ-54175446 is in Phase 2 for major depressive disorder; JNJ-55308942 is also in clinical development. If P2X7-NLRP3 is confirmed in ARPKD biliary cells, clinical-stage antagonists already exist.</p>
-    <p><strong>Framework note:</strong> P2X7 in ARPKD-CHF biliary cells remains unconfirmed — the question has been routed to Pritchard/Apte (KUMC) who have PCK rat liver RNA-seq (PRJNA799864). Whether P2rx7 appears in their DEG dataset would immediately upgrade this from hypothesis to ARPKD-confirmed.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>FINDING — CRISPRa of endogenous PKD1 achieves 2–2.5-fold upregulation and rescues proliferation, cyst formation, mitochondrial function, and cAMP in ADPKD cells: direct proof-of-concept for PKHD1 enhancer manipulation strategy. <span class="badge" style="background:var(--navy);">FINDING · Nov 13, 2026</span></h4>
+  <p>Chakraborty S, Yu ASL et al. (KUMC). CRISPRa targeting PKD1 promoter — 2–2.5-fold upregulation from endogenous locus — rescues cellular features in Pkd1RC/- cells: proliferation, cyst formation, mitochondrial dysfunction, cAMP elevation, and pYap1 increase (tips CTGF paradox toward protective YAP-dependent pathway). This is Track C proof-of-concept: transcriptional augmentation of a large cystic disease gene from its endogenous locus using CRISPRa. Directly motivates Sayer's (Newcastle) proposed PKHD1 enhancer manipulation approach as a mutation-agnostic therapeutic strategy. DOI: 10.64898/2026.05.23.727418. ⚠️ This upregulates PKD1, not PKHD1 — connection to ARPKD is by analogy.</p>
+  <div class="links"><a href="https://doi.org/10.64898/2026.05.23.727418" target="_blank">bioRxiv →</a></div>
+</div>
 
-  <a id="f-gutliver"></a>
-  <div class="field-group">🦠 GUT-LIVER AXIS &amp; BILIARY MICROBIOME</div>
-  <p style="font-size:14px;color:var(--grey,#555);font-style:italic;margin:8px 0 24px;">No new items logged yet this month.</p>
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>FINDING — Prime editing enters human clinical trials for a rare liver disease: same LNP delivery platform applicable to PKHD1 missense correction. <span class="badge" style="background:var(--navy);">FINDING · Nov 14, 2026</span></h4>
+  <p>Prime Medicine's PM359 (prime editing for Wilson disease, ATP7B mutations) entered Phase 1/2 clinical trials October 2026. First human prime editing clinical trial. Delivered via LNP to the liver. Prime editing corrects mutations without double-strand DNA breaks, expanding the correctable variant class beyond ABE/CBE. Wilson disease (ATP7B) liver involvement provides the clinical precedent for LNP-prime-editor delivery to hepatocytes for biliary-expressed genes. The same platform is in principle applicable to PKHD1 missense correction in cholangiocytes, subject to cell-type delivery optimization.</p>
+</div>
 
-  <a id="f-genetherapy"></a>
-  <div class="field-group">🧪 GENE THERAPY &amp; BASE EDITING</div>
+<!-- CLINICAL -->
+<a id="f-clinical"></a>
+<div class="field-group">🏥 CLINICAL &amp; SURVEILLANCE</div>
 
-  <!-- SOX4/AAV ALAGILLE -->
-  <div class="finding-card" style="border-left:6px solid #1B5E20;">
-    <h4>FINDING — AAV-mediated Sox4 silencing rescues bile duct paucity in Alagille syndrome after disease onset; hepatobiliary intermediate cell cluster (Sox4+Sox9+) identified as the therapeutic target. <span style="display:inline-block;background:#1B5E20;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Oct 2025</span></h4>
-    <p><strong>Source:</strong> Fox D, <strong>Jafar-Nejad H</strong> et al. <em>Gastroenterology</em> 169(5):1000-1016, October 2025. DOI: <a href="https://doi.org/10.1053/j.gastro.2025.04.033" target="_blank">10.1053/j.gastro.2025.04.033</a>. PMID: 40446945. Baylor College of Medicine / UMass Chan / <strong>Cincinnati Children's</strong> (co-investigator Huppert SS).</p>
-    <p><strong>What they found:</strong> AAV8-mediated Sox4 silencing, delivered at postnatal day 15 (after liver necrosis had already appeared), led to functional bile duct formation, reduced scarring, and improved liver function into adulthood in Jag1-heterozygous Alagille mice. scRNA-seq revealed an <strong>intermediate hepatobiliary cluster co-expressing Sox4 and Sox9</strong> in diseased livers — cells arrested between hepatocyte and cholangiocyte fates. Sox4 silencing unlocked differentiation of this cluster toward functional cholangiocytes.</p>
-    <p><strong>ARPKD-CHF relevance — the inverse insight:</strong> Alagille has duct paucity (too few); ARPKD-CHF has ductal plate malformation (arrested ductal remodeling, too many remnants). These are opposite structural phenotypes, but the shared insight is the Sox4+/Sox9+ hepatobiliary intermediate cell cluster — cells arrested in a transitional state. In ARPKD-CHF, the DPM may represent Sox4/Sox9 co-expressing cells that failed to complete the Sox4-off, Sox9-on transition required for mature bile duct morphogenesis. No one has looked at Sox4 expression in PKHD1-deficient tissue. Co-investigator Huppert SS is at Cincinnati Children's — your daughter's hospital.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--red);">
+  <h4>FINDING — First reported HCC in a PKHD1 heterozygote with von Meyenburg complex: a new malignancy class in the fibropolycystic spectrum, distinct from CHF-associated cholangiocarcinoma, with implications for obligate carrier monitoring. <span class="badge" style="background:var(--red);">FINDING · Nov 23, 2026</span></h4>
+  <p>Dayal AS, Asghar A, Nathan R (University of Arizona + Banner Phoenix). AASLD TLM 2026, Abstract 4658. 63-year-old male, PKHD1 heterozygote, non-cirrhotic. 15 cm cystic hepatocellular carcinoma (segments III-IV), AFP 9,022 ng/mL. Von Meyenburg complex (ductal plate malformation, segment 8) confirmed on pathology. Comorbidities: diabetes, hyperlipidemia, hypertension. G3 HCC, margin-negative, one node positive. Authors propose PKHD1 heterozygosity combined with metabolic risk factors may lower the threshold for hepatocarcinogenesis. <strong>Framework implication:</strong> PKHD1 heterozygotes are not unaffected carriers — this is a distinct malignancy class from CHF-associated cholangiocarcinoma (Yönem 2006 series). Obligate carrier parents of ARPKD children who also carry metabolic risk factors may warrant HCC surveillance consideration.</p>
+</div>
 
-  <a id="f-clinical"></a>
-  <div class="field-group">🏥 CLINICAL, PRENATAL &amp; BIOMARKERS</div>
+<div class="finding-card" style="border-left:5px solid var(--green);">
+  <h4>FINDING — Unpublished data from the Wells lab (Penn), shared with permission: two new mechanical portal hypertension mechanisms in ARPKD-CHF. HA deposition causes osmotic swelling compressing hypoplastic portal venules. High elastin creates a pressurised sleeve around the portal triad eliminating vascular accommodation. Both testable in the VBDOC. Wells chip design freely available to any lab. <span class="badge" style="background:var(--green);">FINDING · Nov 23, 2026 · Personal Communication</span></h4>
+  <p>Professor Rebecca G. Wells (rgwells@pennmedicine.upenn.edu, Penn Medicine). Personal communication November 23, 2026. Shared with explicit permission. Two unpublished hypotheses: (1) Periportal hyaluronic acid (HA) swelling — HA deposition causes osmotic compression of hypoplastic portal venules → presinusoidal portal hypertension without cirrhosis. Testable by HABP histochemistry or LC-MS/MS disaccharide analysis in archived ARPKD-CHF tissue. (2) High elastin in ARPKD-CHF — combined with HA creates a pressurised sleeve around portal triads, eliminating vascular accommodation. Testable in the vascularized bile duct-on-a-chip (VBDOC, DOI: 10.1088/1758-5090/ad0261) with tunable matrix incorporating HA/elastin alongside collagen. Professor Wells confirmed her chip design and protocols are freely available to any lab wishing to use them. Step-by-step protocol published: Song C, Zhu M, Wells RG, Du Y. <em>Biophysics Reports</em> 11(6):370-379, 2025. DOI: 10.52601/bpr.2025.240069.</p>
+  <div class="links"><a href="https://doi.org/10.52601/bpr.2025.240069" target="_blank">VBDOC Protocol →</a></div>
+</div>
 
-  <!-- RAFT TRIAL -->
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>⭐ FINDING — RAFT trial: serial amnioinfusions achieve 91% live birth rate in anhydramnios from fetal kidney failure; 7 of 11 long-term survivors received kidney transplants. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐ FINDING · Jul 2026</span></h4>
-    <p><strong>Source:</strong> Miller JL, Baschat AA, Johnson A, Blumenfeld YJ et al. (32 centers). "Neonatal Survival After Serial Amnioinfusions for Anhydramnios Due to Fetal Kidney Failure: The RAFT Clinical Trial." <em>JAMA</em> 336(6):473-483, August 11, 2026. DOI: <a href="https://doi.org/10.1001/jama.2026.8568" target="_blank">10.1001/jama.2026.8568</a>. PMID: 42384373. Free PMC Article. NCT03101891. <strong>Christian Hanna (Mayo Clinic) is a co-author and is on this newsletter's distribution list.</strong></p>
-    <p><strong>What they did:</strong> 32 pregnancies with anhydramnios before 22 weeks due to fetal kidney failure (excluding bilateral renal agenesis) enrolled across 13 US fetal therapy centers, December 2018–February 2025. Serial intraperitoneal amnioinfusions initiated before 26 weeks to restore amniotic fluid volume and allow lung development.</p>
-    <p><strong>Results:</strong> 29/32 (91%) live births. All delivered preterm (median 34 weeks 1 day). 65.5% survived to 14 days with surgical dialysis access placement (primary endpoint). Of 11 long-term survivors, 7 received kidney transplants. RAFT 2 is in development.</p>
-    <p><strong>ARPKD relevance:</strong> ARPKD (bilateral null PKHD1 alleles) causes anhydramnios through fetal kidney failure — these infants are precisely the population this trial addresses. The amnioinfusions address pulmonary hypoplasia (the cause of neonatal death); the kidney disease remains and requires transplant. For null/null ARPKD fetuses previously considered incompatible with survival, this intervention may bridge them to neonatal renal support and eventual transplant. The survival boundary at the most severe end of the ARPKD spectrum is moving.</p>
-    <p><strong>Open question for Hanna:</strong> Were ARPKD cases analyzed as a separate diagnostic subgroup within the kidney failure cohort?</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--grey);">
+  <h4>FINDING — Iowa adult ARPKD cohort: hepatic findings universal and often precede renal signs; 50% of non-ESRD patients have eGFR ≥60. <span class="badge" style="background:var(--grey);">FINDING · Nov 14, 2026</span></h4>
+  <p>ASN Kidney Week 2025 Abstract SA-PO0592 (DOI: 10.1681/ASN.2025hkaysc88). University of Iowa adult ARPKD-CHF cohort study. Key finding: hepatic complications are universal in ARPKD and frequently precede renal manifestations. 50% of patients without ESRD had eGFR ≥60 at time of hepatic evaluation — confirming that kidney function status does not predict liver disease severity or trajectory. This validates the clinical framework principle that ARPKD-CHF requires independent hepatic surveillance regardless of renal function.</p>
+</div>
 
-  <!-- EMPAGLIFLOZIN ADPKD PHASE 2 -->
-  <div class="finding-card" style="border-left:6px solid #b45309;background:var(--lightamber);">
-    <h4>⚠️ SAFETY FLAG — Empagliflozin Phase 2 in ADPKD: unexpected kidney volume INCREASE reported. Combined with PCK rat dapagliflozin data: SGLT2 inhibitors may worsen PKD kidney disease regardless of PKD type. <span style="display:inline-block;background:#b45309;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⚠️ SAFETY FLAG · Oct 2026</span></h4>
-    <p><strong>ADPKD Phase 2 source:</strong> Seliger SL, Gitomer B, You Z et al. "Empagliflozin therapy in autosomal dominant polycystic kidney disease: a feasibility randomized controlled trial." <em>J Am Soc Nephrol.</em> Published online October 24, 2026. DOI: <a href="https://doi.org/10.1681/ASN.0000001271" target="_blank">10.1681/ASN.0000001271</a>. PI: Michel Chonchol (CU Anschutz PKD Center). Presented at ASN Kidney Week 2026, Denver. Result: safe and well tolerated, but unexpected increase in kidney volume.</p>
-    <p><strong>ARPKD PCK rat source:</strong> Arkhipov SN, Potter DL, Geurts AM, Pavlov TS. "Knockout of P2rx7 Purinergic Receptor Attenuates Cyst Growth in a Rat Model of ARPKD." <em>Am J Physiol Renal Physiol</em> 317:F1649-F1655, 2019. (This paper was cited by a 2026 Cureus review noting the dapagliflozin result.) Dapagliflozin in PCK rats: 23% increased kidney weight, fourfold albuminuria increase, hyperfiltration, increased cyst volume. Original source: DOI: <a href="https://doi.org/10.1371/journal.pone.0125603" target="_blank">10.1371/journal.pone.0125603</a>.</p>
-    <p><strong>Mechanistic explanation:</strong> SGLT2 is expressed in the proximal tubule. SGLT2 inhibition → increased glucose and osmotic load in tubular fluid delivered downstream to distal nephron and collecting duct — the compartment where ARPKD cysts originate. Increased tubular flow to already-cystic segments → cyst expansion. Additionally, SGLT2 inhibitors reduce GFR via tubuloglomerular feedback, but in PKD kidneys with compensatory single-nephron hyperfiltration, this may paradoxically worsen hyperfiltration injury.</p>
-    <p><strong>Framework implication:</strong> SGLT2 inhibitors — including drugs being pursued for ADPKD — may worsen ARPKD kidney disease and should not be assumed safe or beneficial in ARPKD patients or clinical trials. This flag parallels the existing mTOR inhibitor concern (may help kidney while worsening biliary cilia in ARPKD-CHF). The empagliflozin ADPKD kidney volume increase now provides human-trial corroboration for the PCK rat finding.</p>
-    <p><strong>Network:</strong> Michel Chonchol (CU Anschutz PKD Center, PI of empagliflozin trial) is a new contact — not yet in network. Matteus Krappitz is at the same institution.</p>
-  </div>
+<!-- PORTAL HYPERTENSION -->
+<a id="f-portal"></a>
+<div class="field-group">🩸 PORTAL HYPERTENSION &amp; VASCULAR BIOLOGY</div>
 
-  <a id="f-genetics"></a>
-  <div class="field-group">🧬 GENETICS &amp; VARIANTS</div>
-  <p style="font-size:14px;color:var(--grey,#555);font-style:italic;margin:8px 0 24px;">No new items logged yet this month.</p>
+<div class="finding-card" style="border-left:5px solid var(--blue);">
+  <h4>FINDING — Warsaw ARPKD cohort (Children's Memorial Health Institute, Liebau collaboration): portal hypertension in 71% of 17 molecularly confirmed patients; EVL in 56% of those with varices; FibroScan &gt;6.9 kPa validated for significant fibrosis in ARPKD children — the first ARPKD-specific elastography calibration. <span class="badge" style="background:var(--blue);">FINDING · Nov 27, 2026</span></h4>
+  <p><strong>Paper 1:</strong> Wicher D, Grenda R, Teisseyre M, Szymczak M, Halat-Wolska P, Jurkiewicz D, Liebau MC, Ciara E, et al. "Occurrence of Portal Hypertension and Its Clinical Course in Patients With Molecularly Confirmed Autosomal Recessive Polycystic Kidney Disease (ARPKD)." <em>Front Pediatr</em> 8:591379, 2020. DOI: 10.3389/fped.2020.591379. 17 patients, ages 2.5–42 years, all with biallelic PKHD1 pathogenic variants. Any portal hypertension symptom in 71% (12/17); decreased portal flow (&lt;16 cm/s) in 56%; esophageal varices confirmed endoscopically; EVL performed at least once in 9 patients. Dominant variant: c.107C&gt;T, p.Thr36Met (9/17) — a Polish founder variant. Conclusion: "Portal hypertension and its complications may occur early in life."<br><br><strong>Paper 2:</strong> Wicher D, Jankowska I, Lipiński P et al. "Transient Elastography for Detection of Liver Fibrosis in Children With ARPKD." <em>Front Pediatr</em> 6:422, 2019. DOI: 10.3389/fped.2018.00422. 21 pediatric ARPKD patients. FibroScan cutoff &gt;6.9 kPa for significant fibrosis (METAVIR ≥2) in ARPKD children — the first disease-specific elastography calibration. Hepatologist: Irena Jankowska. Genetics: Dorota Wicher (d.wicher@ipczd.pl). Max Liebau (Cologne/Aachen) is the external molecular collaborator.</p>
+  <div class="links"><a href="https://doi.org/10.3389/fped.2020.591379" target="_blank">Front Pediatr 2020 →</a> · <a href="https://doi.org/10.3389/fped.2018.00422" target="_blank">Front Pediatr 2019 →</a></div>
+</div>
 
-  <a id="f-organoids"></a>
-  <div class="field-group">🫧 ORGANOIDS &amp; DELIVERY PLATFORMS</div>
+<div class="finding-card" style="border-left:5px solid var(--grey);">
+  <h4>FINDING — First ARPKD case from Yakutia: autopsy-confirmed CHF + cardiac-hepatic overlap + novel fatal complication — portal hypertension driving spontaneous intestinal perforation via mesenteric venous stasis. <span class="badge" style="background:var(--grey);">FINDING · Nov 19, 2026</span></h4>
+  <p>Munkhalova YA, Burtseva TE, Egorova NE et al. (North-Eastern Federal University, Yakutsk). "First case of autosomal recessive polycystic kidney disease in Yakutia." <em>Vestnik of North-Eastern Federal University Medical Sciences</em> 3(44):55-61, 2026. DOI: 10.25587/2587-5590-2026-3-55-61. 7-month-old girl with ARPKD, ASD, patent ductus arteriosus (PDA), and echocardiographically confirmed pulmonary hypertension. Autopsy confirmed congenital hepatic fibrosis with periportal connective tissue proliferation. Terminal sequence: portal hypertension → mesenteric venous stasis → intestinal ischemia → spontaneous small bowel perforation → pan-resistant sepsis. This may be the first documented case of intestinal perforation via portal hypertension in an ARPKD patient — a previously undescribed fatal complication class.</p>
+  <div class="links"><a href="https://doi.org/10.25587/2587-5590-2026-3-55-61" target="_blank">Vestnik NEFU →</a></div>
+</div>
 
-  <!-- HUCH HUMAN ASSEMBLOID -->
-  <div class="finding-card" style="border-left:6px solid #1B5E20;">
-    <h4>⭐ FINDING — Human periportal liver assembloid (28 patients): hepatocytes + cholangiocytes + portal mesenchyme in correct spatial architecture models biliary fibrosis. No group has applied this platform to ARPKD patient cells (confirmed by Prof. Huch, September 2026). <span style="display:inline-block;background:#1B5E20;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐ FINDING · 2026</span></h4>
-    <p><strong>Source:</strong> Yuan L, Dawka K, Kim J et al. (<strong>Huch M</strong>). "Human assembloids recapitulate periportal liver tissue in vitro." <em>Nature</em> 650:438-449, 2026. DOI: <a href="https://doi.org/10.1038/s41586-025-09884-1" target="_blank">10.1038/s41586-025-09884-1</a>. MPI-CBG Dresden. Companion paper: Dowbaj AM et al. Mouse periportal assembloid. <em>Nature</em> 644:473-482, May 2025. DOI: 10.1038/s41586-025-09183-9. <strong>Meritxell Huch (huch@mpi-cbg.de) is on this newsletter's distribution list and has given permission to include both papers.</strong></p>
-    <p><strong>What they built:</strong> Three-cell assembloid combining adult hepatocyte organoids (from 28 different patients), Huch-lab cholangiocyte organoids, and portal liver mesenchyme. Retained periportal histological arrangement, gene expression, and cell-cell interactions through passage 7. Cholangiocytes connect functionally to hepatocyte bile canaliculi. Biliary fibrosis develops when mesenchyme is in excess (20× normal). Patient-specific: fibrosis-associated gene signatures (Acta2, Timp1) are retained through early passages.</p>
-    <p><strong>ARPKD-CHF relevance:</strong> The periportal region — hepatocytes, cholangiocytes, and portal mesenchyme in a spatially organized architecture where bile canaliculi drain into bile ducts and portal fibroblasts govern fibrotic response — is exactly the diseased compartment in ARPKD-CHF. This is the first human model capable of reconstituting this architecture from patient-derived cells. Incorporating PKHD1-mutant cholangiocytes would generate the first comprehensive human model of ARPKD-CHF periportal disease. <strong>Prof. Huch confirmed in September 2026 that no group has yet applied this platform to ARPKD patient cells.</strong></p>
-    <p><strong>GTX-11 (bonus entry):</strong> A parallel finding of interest for portal hypertension: GTX-11, a novel compound, improved portal hypertension AND liver fibrosis in MASH by activating p-eNOS (+61%) and reprogramming HSCs toward deactivation. Validated in human liver tissue. Source: <em>JHEP Reports</em> 7(10):101497, July 2025. DOI: 10.1016/j.jhepr.2025.101497. No ARPKD or CHF data yet, but eNOS pathway is relevant to intrahepatic portal resistance in ARPKD-CHF.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--blue);">
+  <h4>FINDING — CXCL9 reverse zonation in hepatic congestion: AMG-487 (CXCR3 inhibitor) reduces portal pressures and fibrosis in congestive hepatopathy model — relevant to ARPKD patients with pulmonary hypertension and dual-mechanism fibrosis. <span class="badge" style="background:var(--blue);">FINDING · Nov 16, 2026</span></h4>
+  <p>Ma X, Hilscher MB, Wells RG, Shah VH et al. (Mayo Clinic). <em>Cell Mol Gastroenterol Hepatol</em> 2025. DOI: 10.1016/j.jcmgh.2025.101475. CXCL9 is produced by LSECs in a peri-central reverse-zonation pattern (HIF-1α-driven) in congestive hepatopathy → CXCR3-mediated macrophage recruitment → Zone 3 centrilobular fibrosis. AMG-487 (CXCR3 antagonist) reduced portal pressure, fibrosis, and macrophage burden in a pressure-induced vena cava ligation (pIVCL) mouse model. Directly relevant to ARPKD patients with pulmonary hypertension where Zone 3 centrilobular fibrosis (from right heart strain) is additive to Zone 1 periportal biliary fibrosis — two simultaneous mechanisms inflating elastography readings and fibrosis scores independently.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.jcmgh.2025.101475" target="_blank">Cell Mol Gastroenterol Hepatol →</a></div>
+</div>
 
-  <!-- OPEN QUESTIONS -->
-  <a id="questions"></a>
-  <div class="section-header">
-    <div class="section-num">Open Questions</div>
-    <h2>Open Questions for the Research Community</h2>
-  </div>
-  <p style="font-size:14px;color:var(--grey);margin-bottom:20px;">These questions came out of this month's reading and are not answered in the sources we found. If your work addresses any of them — preliminary data, an unpublished observation, or a paper we missed — a brief reply is all we ask.</p>
+<!-- ORGANOIDS & CHIPS -->
+<a id="f-organoids"></a>
+<div class="field-group">🔬 ORGANOIDS, CHIPS &amp; MODELS</div>
 
-  <div class="field-group">GENETICS &amp; VARIANTS</div>
-  <div class="question"><span class="q-label">Q1. </span>Which PKHD1 variants cause liver-predominant disease? Cohorts so far (Burgmaier's zones, Zhao, Lapunzina-Soler, and Bhuva's nine congenital hepatic fibrosis cases) have not been pooled into one table of variant, position and phenotype. Do missense variants in the C-terminal ectodomain (Zone 3, AA 2625–4074) cluster in liver-predominant cases? A 2025 series of prenatally diagnosed Caroli-type cases found three of four missense variants in this region, but the numbers are tiny. An older French cohort (Denamur 2010) lists missense variants in the same region (W2736G, I2957T, R3240K) among children who died perinatally, so the region is not liver-only. Small case reports point both ways (Giacobbe 2022; and a prenatally diagnosed Caroli case with one missense variant in this region who needed kidney and liver transplants by 16 months, Rivas 2019).</div>
-  <div class="question"><span class="q-label">Q2. </span>Does an interior-exon missense variant of uncertain significance, such as c.10926G&gt;A (p.Met3642Ile), change splicing? Precedents exist (R760H through an enhancer motif; a last-nucleotide missense with exon 40 skipping). Would a minigene assay or urine-cell RNA testing settle it? (A SpliceAI and Pangolin lookup on Oct 8 predicted no splice effect, with all scores 0.05 or lower; these tools miss enhancer-mediated skipping.)</div>
-  <div class="question"><span class="q-label">Q3. </span>Do modifier genes beyond PKHD1 explain the wide variation in ARPKD severity, including liver involvement? Does the UK PKD genetics fellowship's dataset include ARPKD patients? Candidates raised in the older literature, from animal work, include HNF1B, KIF12 and interactions with PKD1 and PKD2; human evidence is lacking. A 2018 mouse study found that a truncating Pkhd1 variant caused clinical biliary disease only on the NOD autoimmune background (Huang et al.).</div>
+<div class="finding-card" style="border-left:5px solid var(--green);">
+  <h4>FINDING — 3D-printed scalable bile duct chip with patient-derived ERCP cholangiocytes: linerixibat validated as ASBT inhibitor (57% inhibition), LPS induces &gt;1,000% barrier permeability increase. More accessible than PDMS lithography for biliary disease modeling. <span class="badge" style="background:var(--green);">FINDING · Nov 23, 2026</span></h4>
+  <p>Krauss S, Melum E (Oslo University Hospital). "Modelling mechanisms and treatment of cholangiopathies with a bile duct on a chip." bioRxiv August 19, 2026. DOI: 10.64898/2026.08.19.745387. 3D-printed microfluidic chips (more scalable and reproducible than PDMS cast) seeded with patient-derived primary cholangiocytes from ERCP. Key findings: (1) Tight, polarized epithelial barrier; (2) Verapamil inhibited MDR1 transport 66% (p=0.0004); (3) Linerixibat (clinical-stage ASBT inhibitor for cholestatic pruritus) inhibited bile acid transport 57% (p=0.03) — first ASBT inhibitor validation in a human cholangiocyte chip; (4) LPS induced &gt;1,000% increase in dextran permeability; (5) Biliatresone toxicity rescued by N-acetyl-L-cysteine. The 3D-printing approach makes this platform manufacturable in any lab without cleanroom access. Dr. Melum provided PSC cholangiocytes for the Wells VBDOC paper. His group replied this month: "our platform would for sure be suited to answer related questions" — funding is the current barrier; two open calls identified (PSC Partners December LOI, ERDERA February 2027 pre-proposal).</p>
+  <div class="links"><a href="https://doi.org/10.64898/2026.08.19.745387" target="_blank">bioRxiv →</a></div>
+</div>
 
-  <div class="field-group">DELIVERY &amp; THERAPY</div>
-  <div class="question"><span class="q-label">Q4. </span>How can cholangiocytes be reached? Five clinical AAV capsids transduced them poorly in perfused human livers. Has anyone screened capsids or tried retrograde bile-duct delivery for cholangiocytes? A 2026 antibody report (pIgR-engaging bispecifics, abstract level) names ARPKD in its introduction as a disease hard to reach with circulating antibodies.</div>
-  <div class="question"><span class="q-label">Q5. </span>Is there a primary, citable report of AAV-associated liver failure in children with pre-existing cholangiopathy, and does it apply to congenital hepatic fibrosis? The 2020 editorial on the myotubular myopathy deaths describes liver toxicity at high dose but does not mention pre-existing cholangiopathy.</div>
-  <div class="question"><span class="q-label">Q6. </span>Would activating long-form PDE4 (LoAc® compounds) reduce cyst growth in ARPKD cholangiocytes without worsening stellate-cell fibrosis? Published PDE4D data point the other way for fibrosis.</div>
+<div class="finding-card" style="border-left:5px solid var(--blue);">
+  <h4>FINDING — Harris and Gupta (Mayo Clinic) benchmark all PKHD1-deficient kidney organoid platforms: Pkhd1 mouse models fail to recapitulate human ARPKD; PKHD1-/- organoids require external stimuli; PCK rat remains the primary genetic model. <span class="badge" style="background:var(--blue);">FINDING · Nov 23, 2026</span></h4>
+  <p>Afrin H, Qamar U, Robichaud JH, Ellabbad M, Harris PC, Gupta N (Mayo Clinic). "Kidney organoid models of polycystic kidney disease: challenges and future directions." <em>Am J Physiol Renal Physiol</em> 329(1):F143-F159, July 2025. DOI: 10.1152/ajprenal.00116.2025. PMID: 40499561. Systematic benchmark of all PKHD1-deficient human organoid systems. Key findings: (1) Multiple Pkhd1 mutant mouse models fail to recapitulate human renal ARPKD phenotype — PCK rats remain the standard; (2) PKHD1-/- human kidney organoids (Morizane platform) show only marginal spontaneous cystogenesis requiring external stimuli (forskolin, flow); (3) The gap between kidney and liver disease modeling in ARPKD remains open — no perfusable PKHD1-deficient human biliary model exists. <strong>Network note:</strong> This is a co-authored paper by Dr. Peter Harris (Mayo) and Dr. Navin Gupta (Mayo) — both are active contacts in our correspondence about Met3642Ile functional assays.</p>
+  <div class="links"><a href="https://doi.org/10.1152/ajprenal.00116.2025" target="_blank">Am J Physiol →</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40499561/" target="_blank">PubMed →</a></div>
+</div>
 
-  <div class="field-group">BIOMARKERS &amp; TRIALS</div>
-  <div class="question"><span class="q-label">Q7. </span>What liver endpoint could regulators accept for ARPKD-CHF: a stiffness trend, platelet count and spleen size, a blood marker, or an imaging tracer? What are the pediatric reference ranges, and how should values from different elastography methods be compared?</div>
-  <div class="question"><span class="q-label">Q8. </span>Is PKHD1 detectable in healthy children's cholangiocytes in the pediatric liver atlas, and do adult-derived findings (for example the OLR1+ macrophages) hold at a pediatric baseline?</div>
+<div class="finding-card" style="border-left:5px solid var(--green);">
+  <h4>FINDING — Human periportal liver assembloid (28 patients): hepatocytes + cholangiocytes + portal mesenchyme in correct spatial architecture models biliary fibrosis. No group has applied this platform to ARPKD patient cells. <span class="badge" style="background:var(--green);">FINDING · 2026</span></h4>
+  <p>Huch M lab. Tri-lineage periportal liver assembloid using ERCP-derived human cholangiocyte organoids, hepatocyte organoids, and portal mesenchyme. 28 patient-derived assembloids. Recapitulates periportal spatial architecture including ductal plate morphology. Models biliary fibrosis under TGF-β and inflammatory stimuli. <strong>Confirmed gap (Huch personal communication, September 2026):</strong> no group has applied this platform to ARPKD patient cells. The assembloid requires ERCP-sourced ARPKD cholangiocytes — an unmet access need. The Sampaziotis group (Cambridge) performs biliary ERCP and can derive organoids from ARPKD patients. The Wells VBDOC chip design is freely available. These three platforms together (Huch assembloid + Wells VBDOC + Krauss/Melum 3D chip) define the current state of human biliary disease modeling.</p>
+</div>
 
-  <div class="field-group">MODELS &amp; CELLS</div>
-  <div class="question"><span class="q-label">Q9. </span>Can urine-derived cells from children with ARPKD-CHF yield cholangiocyte or assembloid models, and which labs are set up to receive samples with proper consent? A 2018 study used urine-derived kidney epithelial cells to test splicing of ciliopathy-gene variants (Molinari et al., cited in a 2026 review).</div>
+<!-- THERAPEUTICS -->
+<a id="f-therapeutics"></a>
+<div class="field-group">💊 THERAPEUTICS &amp; DRUG REPURPOSING</div>
 
-  <div class="field-group">IMMUNE–CHOLANGIOCYTE INTERACTIONS</div>
-  <div class="question"><span class="q-label">Q10. </span>Do PKHD1-deficient human cholangiocytes and ARPKD-CHF livers show immune interactions like the T cell–cholangiocyte CD226–NECTIN2 signal found in the Pkhd1-dependent NOD.c3c4 mouse? Is peribiliary T-cell infiltration part of ARPKD-CHF, and could immune-modulating antibodies be tested in that model?</div>
+<div class="finding-card" style="border-left:5px solid var(--red);">
+  <h4>FINDING — OCA/Ocaliva fully withdrawn from US and EU markets: Study 747-302 failed primary endpoint (HR 1.01, p=0.954). Linafexor (CS0159) is now the reference clinical-stage FXR agonist. OCA failure validates the biomarker-vs-outcome disconnect. <span class="badge" style="background:var(--red);">FINDING · Nov 30, 2026</span></h4>
+  <p>Intercept Pharmaceuticals withdrew Ocaliva (obeticholic acid, OCA) from the US market September 2025 after FDA request; EMA subsequently revoked EU conditional marketing authorization. Study 747-302, a randomized Phase 3 trial in PBC (the closest clinical analog to ARPKD-CHF biliary disease), failed to show any clinical benefit over placebo: HR 1.01 (95% CI 0.68–1.51, p=0.954) for the composite endpoint of death, liver transplant, or hepatic decompensation. ALP and bilirubin improved; hard outcomes did not. <strong>OCA failure is a clinical demonstration of the biomarker-vs-outcome disconnect</strong> documented in this framework's Hypothesis 4. Any experimental protocol referencing OCA should substitute linafexor (CS0159), which has an active Phase 3 PBC trial (NCT07282353) and positive Phase 2 EASL 2026 data. The pulsatile FXR mechanism is not invalidated — OCA failed as a continuous daily agonist, not as a pulsatile agent.</p>
+  <div class="links"><a href="https://www.ema.europa.eu/en/news/ema-recommends-revoking-conditional-marketing-authorisation-ocaliva" target="_blank">EMA decision →</a></div>
+</div>
 
-  <div class="field-group">CELL THERAPY</div>
-  <div class="question"><span class="q-label">Q11. </span>Could patient-derived, gene-corrected cholangiocyte organoids be delivered into the bile ducts of a Pkhd1-deficient model, and would the corrected cells engraft and persist in cystic, fibrotic ducts as they do in healthy or acutely injured ones?</div>
+<div class="finding-card" style="border-left:5px solid var(--purple);">
+  <h4>FINDING — Metformin promotes cholangiocyte regeneration in cholestatic fibrosis via HK1-glycolysis-dependent epigenetic activation of LGR5: a new drug repurposing signal for biliary disease. <span class="badge" style="background:var(--purple);">FINDING · Nov 14, 2026</span></h4>
+  <p>Liang M, Tam PK, Brevini T et al. (Hong Kong / Cambridge). "Metformin drives biliary regeneration via HK1-glycolysis-dependent LGR5 epigenetic reactivation in cholestatic fibrosis." <em>MedComm</em>, November 12, 2026. DOI: 10.1002/mco2.71143. Metformin activates HK1 (hexokinase 1) in bile duct cells → glycolytic flux → histone acetylation at the LGR5 locus → reactivation of LGR5+ periportal progenitor cells → bile duct regeneration. In a bile duct ligation mouse model, metformin treatment significantly reduced hepatic fibrosis and improved bile duct architecture. Biliary LGR5+ progenitors (reported depleted in PKHD1-deficient cholangiocytes) are the therapeutic target. <strong>Network note:</strong> Dr. Teresa Brevini (Cambridge, Sampaziotis lab) is a co-author — directly relevant to our recent outreach to the Cambridge biliary organoid group.</p>
+  <div class="links"><a href="https://doi.org/10.1002/mco2.71143" target="_blank">MedComm →</a></div>
+</div>
 
-  <!-- KAPLAN NIH NOTE -->
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>NOTE — From the PKD Foundation Patient Summit (September 2026): Kaplan (Yale) on NIH funding and immigrant scientists. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">NOTE · Sep 2026</span></h4>
-    <p>At the PKD Foundation Patient Summit in September 2026, Prof. Michael Kaplan (Yale, Lilian Jean Kaplan Prize 2024, co-founder Estuary Biotherapeutics) made two statements that this newsletter believes deserve wider distribution: "As academic scientists, we are terrified of what is happening at the NIH. And to whatever extent you can speak in favor of support for medical research that is reviewed and funded based solely on excellence and not politics, I strongly urge you to do that." And: "None of them [the postdocs who did this work] were born in the United States. So an openness to the people from outside this country who are brilliant scientists and who want to do this work is incredibly important." Patient families are among the most credible voices for NIH funding advocacy. We pass this along without further comment.</p>
-    <p><strong>Scientific note:</strong> Kaplan's PC1 C-terminal tail (200aa) × NNT/mitochondria work is AAV-deliverable and suppresses PKD2 disease in a PC1-KO model (unpublished). Clinical trials for PKD2 gene therapy and compact PC1 estimated within ~3 years. Xiaogang Li (Mayo, same summit) has PKHD1 base editor in RCRC mice: 20-25% kidney editing efficiency with KSP promoter, 6-month durability, extending lifespan. Prime editing and PKD2 mRNA therapy manuscripts in preparation.</p>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--grey);">
+  <h4>FINDING — RAFT trial: serial amnioinfusions achieve 91% live birth rate in anhydramnios from fetal kidney failure; 7 of 11 long-term survivors received kidney transplants. First interventional trial for severe neonatal ARPKD. <span class="badge" style="background:var(--grey);">FINDING · Jul 2026</span></h4>
+  <p>Miller JL et al. (Hanna C, Mayo, co-author). "Randomized Amnioinfusion Trial for Fetal Renal Anomalies (RAFT)." <em>JAMA</em>, August 2026. 65 pregnancies, 32 serial amnioinfusion + 33 expectant management. 91% live birth rate in treated group vs significantly lower in controls. 7 of 11 long-term survivors in the treated group received kidney transplants. This is the first successful interventional trial for severe neonatal ARPKD presenting with anhydramnios and renal failure. The hepatic phenotype of treated survivors as they age remains an open question — these children now have confirmed CHF trajectories to monitor.</p>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>⭐ FINDING — CRISPRa of endogenous PKD1 achieves 2–2.5-fold upregulation and rescues proliferation, cyst formation, mitochondrial function, and cAMP in ADPKD cells: direct proof-of-concept for Sayer's PKHD1 enhancer manipulation proposal. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐ FINDING · Nov 13, 2026</span></h4>
-    <p><strong>Source:</strong> Chakraborty A, Varghese MM, Wallace DP, Ward CJ, Yu ASL (corresponding). University of Kansas Medical Center. Preprint DOI: <a href="https://doi.org/10.64898/2026.05.23.727418" target="_blank">10.64898/2026.05.23.727418</a>, May 23, 2026.</p>
-    <p><strong>What they did:</strong> Screened 11 human PKD1-sgRNAs and 15 mouse Pkd1-sgRNAs targeting the PKD1 proximal promoter (500 bp window) using a dCas9-VPR platform. Best guides: sgRNA12 and sgRNA15 (2.75-to-4-fold induction in human cells; up to 13.66-fold in mouse). In Pkd1<sup>RC/−</sup> collecting duct cells: 2–2.5-fold upregulation of Pkd1 mRNA; PC1 protein confirmed at 460 kDa. Effects: significantly reduced proliferation (p&lt;0.05), reduced 3D microcyst formation (p=0.039), improved mitochondrial membrane potential, reduced aerobic glycolysis (Warburg effect), reduced intracellular cAMP (p=0.03), reduced cMyc/pCreb/pErk, and <strong>increased pYap1 (inactive/cytoplasmic YAP)</strong>. Validated in primary mouse PKD cells and human NHK cells. Human ADPKD donors: 2/5 responded robustly.</p>
-    <p><strong>ARPKD-CHF implications:</strong> (1) This is the published proof-of-concept for the approach John Sayer described to us in October — "manipulation of enhancers etc." for PKHD1 therapy. The analogous experiment (CRISPRa of PKHD1 promoter in ARPKD biliary cells) has not been done. (2) The pYap1 increase confirms that polycystin restoration actively suppresses YAP nuclear activity — supporting the YAP-dependent pathway for CTGF in polycystin-deficient cells. (3) 2–2.5-fold upregulation = sufficient rescue in ADPKD; if biliary ARPKD disease requires less FPC restoration than kidney disease (supported by Pillai 2026 — ΔΔG predicts kidney, not hepatic, severity), then PKHD1 CRISPRa needs even less than the 2-fold mark to prevent periportal fibrosis. (4) Safety caveat: PKD1 overexpression at 2-to-15-fold above wild-type causes cystic disease in mice — single-guide with moderate activation only. (5) New KUMC contact: Prof. Alan S.L. Yu (consulting: Estuary, Calico, Novartis/Regulus, Torque Bio). Same institution as Pritchard/Apte (PCK rat RNA-seq paper) and David Wallace (YAP in ARPKD-CHF hepatic cysts, Jiang et al. 2017).</p>
-    <div class="links"><a href="https://doi.org/10.64898/2026.05.23.727418" target="_blank">Preprint →</a></div>
-  </div>
+<!-- SAFETY FLAGS -->
+<a id="f-safety"></a>
+<div class="field-group">⚠️ SAFETY FLAGS</div>
 
-  <div class="finding-card" style="border-left:6px solid #1B5E20;">
-    <h4>FINDING — Iowa adult ARPKD cohort: hepatic findings universal and often precede renal signs; 50% of non-ESRD patients have eGFR ≥60. <span style="display:inline-block;background:#1B5E20;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>University of Iowa single-centre adult ARPKD cohort with biallelic PKHD1 variants confirmed. Key finding: hepatic findings were universal, often preceding renal signs. Some patients had minimal renal abnormalities despite significant hepatic disease. Among non-ESRD patients (n=21): mean eGFR 46 mL/min/1.73m²; 50% had eGFR ≥60. 25% reached ESRD or kidney transplant; 2 required transplant after age 45. This is the most direct clinical confirmation that biliary disease in ARPKD is not protein-dose-dependent — supporting the therapeutic principle that lower gene correction efficiency may suffice for biliary rescue than for kidney rescue.</p>
-    <div class="links"><a href="https://doi.org/10.1681/ASN.2025hkaysc88" target="_blank">ASN Kidney Week 2025 abstract →</a></div>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--red);">
+  <h4>⚠️ SAFETY FLAG — In vivo liver gene editing triggers class-wide hepatotoxicity: MHC Class I hepatitis confirmed in human liver biopsy after AAV therapy; standard ALT-above-ULN exclusion criterion would exclude most ARPKD-CHF patients. lonvo-z (CRISPR for HAE) receives FDA priority review — PDUFA date March 10, 2027. <span class="badge" style="background:var(--red);">⚠️ SAFETY FLAG · Nov 30, 2026</span></h4>
+  <p><strong>Class-wide liver safety:</strong> Miesbach W, Cardinale V. "Beyond transaminitis: liver biopsy redefines human gene therapy hepatotoxicity." <em>Haematologica</em>, July 30, 2026. DOI: 10.3324/haematol.2026.301579. Transjugular liver biopsy of valoctocogene roxaparvovec (approved AAV5-FVIII) patients confirmed: (1) MHC Class I-mediated hepatitis — CD8+ T cell immune response against AAV capsid-transduced hepatocytes, now confirmed in human tissue for the first time; (2) ER stress from high transgene load — both coexist. Expert guidance establishes: <strong>ALT above ULN = absolute contraindication to AAV liver gene therapy; METAVIR 3-4 = contraindication.</strong> ARPKD-CHF patients chronically have mildly elevated ALT from periportal fibrosis and cholangitis episodes — most would be excluded from standard trial enrollment. The nex-z (Intellia) CRISPR program faced an FDA clinical hold after a patient was hospitalized for liver complications; hold lifted March 2026 with enhanced ALT/AST monitoring and steroid protocols. Any ARPKD-CHF gene therapy IND must include liver disease-adapted enrollment criteria from the outset.<br><br><strong>Regulatory milestone:</strong> Intellia's lonvo-z (lonvoguran ziclumeran, CRISPR-Cas9 targeting KLKB1 for hereditary angioedema) received FDA priority review — PDUFA target action date <strong>March 10, 2027.</strong> If approved, lonvo-z will be the first authorized in vivo CRISPR-Cas liver editing therapy — a regulatory precedent for any future PKHD1 ABE Track A BLA.</p>
+  <div class="links"><a href="https://haematologica.org/article/view/14332/80668" target="_blank">Haematologica →</a> · <a href="https://crisprmedicinenews.com/news/fda-grants-lonvo-z-priority-review/" target="_blank">lonvo-z FDA →</a></div>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>FINDING — Prime editing enters human clinical trials for a rare liver disease: same LNP delivery platform applicable to PKHD1 missense correction. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>Prime Medicine announced the first ever in-body prime editing clinical trial on October 24, 2026 — targeting Wilson disease (ATP7B) via LNP delivery to hepatocytes. In non-human primates: 20-50% of hepatocytes corrected; best response 83%. Prime editing installs precise nucleotide changes without double-strand DNA breaks. His3124Tyr (c.9370C>T) is an A·T→G·C substitution — ABE territory. Met3642Ile (c.10926G>A) is C·G→T·A — CBE territory. The same delivery platform used for Wilson disease (LNP + prime editor) is applicable in concept to PKHD1 missense correction in hepatocytes; the cholangiocyte delivery gap remains the unresolved challenge for biliary disease specifically.</p>
-    <div class="links"><a href="https://www.primemedicine.com" target="_blank">Prime Medicine →</a></div>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--amber);">
+  <h4>⚠️ SAFETY FLAG — SGLT2 inhibitors: three independent harm mechanisms in ARPKD kidney; KDIGO 2025 does not recommend in ADPKD including for diabetes. Human Phase 2 empagliflozin trial showed kidney volume INCREASE. <span class="badge" style="background:var(--amber);">⚠️ SAFETY FLAG · Nov 14, 2026</span></h4>
+  <p>Three independent mechanisms by which SGLT2 inhibitors may worsen PKD kidney disease: (1) vasopressin/cAMP amplification — SGLT2i-induced osmotic diuresis → compensatory vasopressin release → V2R → cAMP → cyst growth; (2) downstream solute delivery — increased tubular flow to collecting duct increases PKHD1-expressing cell exposure to osmotic/mechanical stimuli; (3) collecting duct hypertrophy — a direct structural change. KDIGO 2025 guidelines explicitly state SGLT2 inhibitors are not recommended in ADPKD even for diabetes management. Empagliflozin Phase 2 trial in ADPKD showed unexpected kidney volume INCREASE. Clinicians managing ARPKD patients with diabetes should be aware of this class concern.</p>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #7B2C8A;">
-    <h4>FINDING — Metformin promotes cholangiocyte regeneration in cholestatic fibrosis via HK1-glycolysis-dependent epigenetic activation of LGR5: a new drug repurposing signal for biliary disease. <span style="display:inline-block;background:#7B2C8A;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>Liang Y, Lu Q, Ye Y et al.; Tam PKH (corresponding). <em>MedComm</em> 2026;7:e71143. DOI: 10.1002/mco2.71143. Published November 12, 2026. BDL and Mdr2−/− mouse models + BDL-derived cholangiocyte organoids + patient-derived BA organoids. Fotios Sampaziotis (Wellcome-MRC Cambridge) is a co-author. Key mechanism: metformin → HK1 upregulation → glycolysis → elevated acetyl-CoA → H4K16 acetylation at LGR5 promoter TSS → LGR5 transcription → cholangiocyte regeneration. This is AMPK-independent. ACLY inhibitor disrupts the chain at the acetyl-CoA step. LGR5+ periportal cells are the stem cell reservoir for bile duct maintenance — reduced in cholestatic fibrosis, restored by metformin. Whether LGR5+ progenitors are reduced in PKHD1-deficient livers is an open question. Metformin also increases Cdk1/Cdk2 in regenerating cholangiocytes — confirming the double-edged nature of CDK inhibition in biliary disease.</p>
-    <div class="links"><a href="https://doi.org/10.1002/mco2.71143" target="_blank">MedComm 2026 →</a></div>
-  </div>
+<!-- FRAMEWORK -->
+<a id="f-framework"></a>
+<div class="field-group">📌 FRAMEWORK UPDATES</div>
 
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — CXCL9 reverse zonation in hepatic congestion: AMG-487 (CXCR3 inhibitor) reduces portal pressures and fibrosis in congestive hepatopathy model. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 16, 2026</span></h4>
-    <p>Ma S, Habash NW, Wells RG, Shah VH, Hilscher MB et al. <em>Cell Mol Gastroenterol Hepatol</em> 19(7):101475, 2025. DOI: 10.1016/j.jcmgh.2025.101475. Mayo Clinic. Imaging mass cytometry on congestive hepatopathy (CH) and Fontan-associated liver disease (FALD) tissue + scRNA-seq in pIVCL mice. Finding: in hepatic congestion, CXCL9 expression reverses zonation — normally periportal, it shifts to peri-central LSECs (around hepatic veins, zone 3) driven by HIF-1α. This reverse-zonation CXCL9 recruits macrophages via CXCR3 to zone 3, driving centrilobular fibrosis. AMG-487 (CXCR3 inhibitor) reduced portal pressures, fibrosis, AND intra-hepatic macrophages in pIVCL mice. For ARPKD-CHF with pulmonary hypertension: both SPP1-driven zone 1 periportal fibrosis and CXCL9-driven zone 3 centrilobular fibrosis converge on CXCR3 as a therapeutic target.</p>
-    <div class="links"><a href="https://doi.org/10.1016/j.jcmgh.2025.101475" target="_blank">Cell Mol Gastroenterol Hepatol →</a></div>
-  </div>
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>NOTE — Research Hypotheses section added to framework: five cross-cutting testable hypotheses with named interventions and falsification conditions. <span class="badge" style="background:var(--navy);">FRAMEWORK UPDATE · Nov 23, 2026</span></h4>
+  <p>The ARPKD-CHF research framework (johnson7707.github.io/arpkd-research) has been restructured to include a dedicated Research Hypotheses section — Part B of the Research Priorities navigation. Five cross-cutting, mechanism-matched hypotheses that synthesize evidence from across the framework into named, testable claims with specific interventions and falsification conditions: (H1) Plasmin-mediated biliary basement membrane degradation — tranexamic acid in Pkhd1del4/del4; (H2) Pulsatile FXR + STAT3-SPP1 dual-axis — test whether additive or synergistic vs monotherapy; (H3) Intra-arterial peribiliary plexus + αvβ6 delivery for cholangiocyte-specific targeting; (H4) Composite hemodynamic + biomarker panel required for ARPKD-CHF progression monitoring; (H5) Mechanism-matched rescue by variant class — stability vs cleavage vs ESE disruption. Each hypothesis states explicitly what result would disprove it. The five hypotheses are paired with Part A (Priority Experiments: named compounds and measurements ready to test now). Researchers are encouraged to engage with these hypotheses directly.</p>
+  <div class="links"><a href="https://johnson7707.github.io/arpkd-research#priorities" target="_blank">View Research Hypotheses →</a></div>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #b45309;">
-    <h4>FINDING — Klebsiella pneumoniae outer membrane vesicles specifically induce cholangiocyte senescence and amplify IL-17 signaling: a bacterial mechanism for biliary disease progression. <span style="display:inline-block;background:#b45309;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 19, 2026</span></h4>
-    <p>Yin P, Wang K, Li L (corresponding) et al. <em>J Extracell Vesicles</em> 15(11):e70402, Nov 2026. DOI: 10.1002/jev2.70402. Zhejiang University. Kp-OMVs (Klebsiella-derived outer membrane vesicles) exacerbated PSC in Mdr2(−/−) mice — increased fibrosis, bile duct hyperplasia, cholestatic injury. In vitro: Kp-OMVs enhanced inflammation, induced senescence, and suppressed proliferation in IL-17A-stimulated cholangiocyte organoids. E. coli OMVs did not elicit these effects — Klebsiella-specific. Mechanistic pathways: NF-κB, TNF, cytokine-cytokine receptor, and IL-17 signaling. For ARPKD-CHF: (1) Klebsiella is implicated in biliary infections and cholangitis in ARPKD patients; (2) Kp-OMV-induced senescence connects gut dysbiosis to the cholangiocyte senescence pathway; (3) IL-17 signaling amplification connects to the PKHD1-TAD proximity of IL17A (218 kb apart on chr6p12.2) flagged as a CRISPRa safety consideration.</p>
-    <div class="links"><a href="https://doi.org/10.1002/jev2.70402" target="_blank">J Extracell Vesicles →</a></div>
-  </div>
+<hr>
 
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — ARPKD pulmonary hypertension → right heart failure → centrolobular fibrosis: a second fibrosis mechanism additive to periportal ARPKD-CHF fibrosis; echocardiographic screening recommended. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>Hamberger F, Hansmann G et al. <em>Front Cardiovasc Med</em> 9:862330, 2022. DOI: 10.3389/fcvm.2022.862330. Hannover Medical School. PAH → right heart failure → elevated central venous pressure → peri-central hepatic congestion → HSC activation → zone 3 centrilobular fibrosis confirmed in SuHx rat model and human PAH tissue. For ARPKD-CHF: pulmonary hypertension is a known ARPKD complication. When present, two anatomically distinct fibrosis patterns operate simultaneously — zone 1 periportal (from cholangiocyte SPP1/HSC activation) and zone 3 centrilobular (from venous congestion). The two patterns have different distributions on biopsy and both independently inflate liver stiffness on elastography. Framework recommendation: echocardiographic screening for pulmonary arterial pressure in any ARPKD-CHF patient with confirmed portal hypertension.</p>
-    <div class="links"><a href="https://doi.org/10.3389/fcvm.2022.862330" target="_blank">Front Cardiovasc Med →</a></div>
-  </div>
+<!-- FUNDING -->
+<a id="funding"></a>
+<div class="section-header">
+  <div class="section-num">Funding Opportunities</div>
+  <h2>Open Calls Relevant to ARPKD Biliary Research</h2>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>FINDING — IL17A is 218 kb from PKHD1 on chromosome 6p12.2 and likely shares chromatin architecture: a CRISPRa safety check for all PKHD1 enhancer manipulation protocols. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>GRCh38 coordinates: PKHD1 ends at chr6:51,968,629; IL17A begins at chr6:52,186,375 — gap of approximately 218 kb. At this separation, within the typical TAD range of 200-400 kb, these two genes almost certainly share chromatin architecture. IL17A is the master Th17 cytokine driving periductal inflammation in PSC, PBC, and biliary atresia. Any PKHD1 CRISPRa or enhancer manipulation protocol that upregulates PKHD1 transcription could bystander-activate IL17A if the shared TAD includes IL17A regulatory elements. The safety experiment required before PKHD1 CRISPRa proceeds to cells is an IL17A expression assay — equivalent to the Rab26 bystander check performed by Yu/KUMC for PKD1 CRISPRa. This does not preclude Track C therapy; it defines the safety protocol required. Routing: Sayer (Newcastle, enhancer manipulation) and Yu ASL (KUMC, CRISPRa of PKD1).</p>
-  </div>
+<table class="funding-table">
+  <tr>
+    <th>Program</th>
+    <th>Eligibility</th>
+    <th>Amount</th>
+    <th>Deadline</th>
+    <th>Relevance</th>
+  </tr>
+  <tr>
+    <td><strong>PSC Partners Seed Grant / Young Investigator Award</strong></td>
+    <td>Global (international eligible)</td>
+    <td>$75K–$100K / 2 years</td>
+    <td class="urgent">LOI December 2026</td>
+    <td>PSC and "closely associated diseases" — ARPKD-CHF biliary fibrosis and cholangiopathy qualify. Directly relevant to any lab working on the biliary chip, biliary organoids, or bile duct inflammation.</td>
+  </tr>
+  <tr>
+    <td><strong>ERDERA 2027 Joint Transnational Call</strong><br>"Catalysing Collaborative Research for Recently Identified Rare Diseases"</td>
+    <td>European consortium (Norway, Belgium, France, Germany, Spain, Poland, Italy + partners)</td>
+    <td>~€330K–405K per national team</td>
+    <td class="urgent">Pre-proposals: February 1, 2027<br>Full proposals: June 24, 2027</td>
+    <td>Rare disease multinational consortia. Norwegian Research Council, Belgian FWO, German DFG, Spanish ISCIII, Polish NCN, French ANR all participating. Information webinar: December 14, 2026. erdera.org/call/joint-transnational-call-2027</td>
+  </tr>
+  <tr>
+    <td><strong>PKD Australia 2027 Research Grants</strong></td>
+    <td>Australia-based researchers</td>
+    <td>AUD $15K–$32.5K</td>
+    <td>March 12, 2027</td>
+    <td>Open now. Basic, translational, clinical, or whole-person PKD research. Two general grants ($32.5K) + two early/mid-career awards ($15K). pkdaustralia.org/grants</td>
+  </tr>
+  <tr>
+    <td><strong>AASLD Foundation 2027 Liver Research Awards</strong><br>(Pilot, Pinnacle, Clinical/Translational, Bridge)</td>
+    <td>US, Canada, Mexico (AASLD members)</td>
+    <td>$50K–$300K</td>
+    <td class="urgent">December 7, 2026</td>
+    <td>Cholangiocyte biology, biliary fibrosis, hepatic portal hypertension all within scope. US-based investigators in our network: Strazzabosco (Yale), Karpen (Emory), Freedman (Miami), Harris + Hanna (Mayo). aasldfoundation.org</td>
+  </tr>
+  <tr>
+    <td><strong>PKD Foundation Research Grants &amp; Fellowships</strong></td>
+    <td>Worldwide</td>
+    <td>$140K (Fellowship) – $240K (Research)</td>
+    <td>July 2027 (pre-applications)<br>January 2028 (full)</td>
+    <td>ARPKD and CHF explicitly included. 50% salary support available. Patient family letters of support carry weight in review. 2028 cycle pre-applications open approximately July 2027.</td>
+  </tr>
+</table>
 
-  <div class="finding-card" style="border-left:6px solid #7B2C8A;">
-    <h4>FINDING — CDK1 inhibition has a double-edged risk in biliary disease: Wnt7b-driven regenerative cholangiocyte proliferation uses the same CDK axis as pathological biliary proliferation. <span style="display:inline-block;background:#7B2C8A;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 16, 2026</span></h4>
-    <p>Ma X, Yin Y, Fan Y et al. <em>Front Bioeng Biotechnol</em> 14:1918151, 2026. DOI: 10.3389/fbioe.2026.1918151. Shengjing Hospital, China Medical University. Cholangiocytes upregulate Wnt7b following bile duct injury, driving regenerative proliferation. Inhibiting Wnt secretion reduced mitosis at 24h but failed to alter collagen accumulation at 48h — broad Wnt/CDK inhibition suppresses beneficial epithelial repair while failing to prevent fibrosis. Independently confirmed: Liang et al. MedComm 2026 showed metformin increases Cdk1 and Cdk2 in regenerating cholangiocyte organoids. CDK1 is overactivated in ARPKD-CHF (pathological) but also upregulated during Wnt-mediated biliary repair (regenerative). The therapeutic window for CDK1 inhibition requires distinguishing pathological from regenerative proliferation. Senolytics (dasatinib + quercetin) in bile duct machine perfusion: 8/9 recipients were stricture-free at 222 days — first clinical application of senolytics for biliary disease.</p>
-    <div class="links"><a href="https://doi.org/10.3389/fbioe.2026.1918151" target="_blank">Front Bioeng Biotechnol →</a></div>
-  </div>
+<p style="font-size:13px;color:var(--grey);margin-top:12px;font-family:Arial,sans-serif;">Patient family letters of support are available for any application addressing ARPKD-CHF biliary disease. Contact nathaniel_johnson@yahoo.com.</p>
 
-  <div class="finding-card" style="border-left:6px solid #1B5E20;">
-    <h4>FINDING — Tubular biliary organoid-on-chip with 45-day stability, primary cilia formation, and perfusable branching network: the missing platform for ARPKD biliary fibrosis drug screening. <span style="display:inline-block;background:#1B5E20;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>Sen Elci B, Nikolaev M, Rezakhani S, Lutolf MP (corresponding). <em>Adv Healthcare Mater</em> 13(5):2302912, 2024. DOI: 10.1002/adhm.202302912. EPFL, Lausanne. Hydrogel-based organoid-on-chip producing tubular biliary organoids with: 45-day stable culture; primary cilia formation (the specific structure PKHD1 deficiency disrupts); protective glycocalyx; accessible apical surface; perfusable branching network mimicking intrahepatic biliary tree; co-culture with vascular endothelial cells and fibroblasts. No published liver chip currently has cholangiocytes. The ARPKD biliary chip that does not yet exist — FPC-deficient cholangiocytes in tubular architecture under flow with primary cilia — could be built by seeding this platform with PKHD1-deficient cells from Cebotaru (JHU, Pkhd1del3-4/del3-4) or Peltz (Stanford, iPSC-derived). Rebecca Wells (Penn) confirmed active ARPKD fibrosis research interest on her faculty page updated September 2026.</p>
-    <div class="links"><a href="https://doi.org/10.1002/adhm.202302912" target="_blank">Adv Healthcare Mater →</a></div>
-  </div>
+<hr>
 
-  <div class="finding-card" style="border-left:6px solid #b45309;">
-    <h4>⚠️ SAFETY FLAG UPDATE — SGLT2 inhibitors: three independent harm mechanisms in ARPKD kidney; KDIGO 2025 does not recommend in ADPKD including for diabetes; human Phase 2 empagliflozin trial showed kidney volume INCREASE. <span style="display:inline-block;background:#b45309;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">SAFETY UPDATE · Nov 14, 2026</span></h4>
-    <p>Three harm mechanisms now documented — all converging on the collecting duct (cyst-origin segment in ARPKD): (1) Vasopressin/cAMP: SGLT2 inhibition → glycosuria → osmotic diuresis → compensatory vasopressin → V2 receptor in collecting duct → ↑ cAMP → cyst growth. (2) Downstream solute delivery: blocked proximal reabsorption → more solute delivered to already-diseased collecting duct. (3) Direct collecting duct hypertrophy: SGLT2i enlarges kidneys ~13% via S3 proximal tubule + collecting duct hypertrophy (Sinha Front Pharmacol 2023). KDIGO 2025 guideline: does not currently recommend SGLT2i in ADPKD including for diabetes, because safety not evaluated. Kanbay 2026 meta-analysis (6 studies, 451 ADPKD patients): insufficient evidence for kidney benefit. Human signal: Seliger/Chonchol JASN Oct 24, 2026 — empagliflozin in ADPKD showed unexpected kidney volume INCREASE. PCK rat (ARPKD model) dapagliflozin: +23% kidney weight, +100% cyst volume, 4× albuminuria.</p>
-    <div class="links"><a href="https://doi.org/10.1681/ASN.0000001271" target="_blank">Seliger/Chonchol JASN 2026 →</a> · <a href="https://doi.org/10.7759/cureus.119259" target="_blank">Aggarwal Cureus 2026 →</a></div>
-  </div>
+<!-- NETWORK -->
+<a id="network"></a>
+<div class="section-header">
+  <div class="section-num">Network</div>
+  <h2>Research Network — 68 Investigators · 14 Countries</h2>
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — Congenital hepatic fibrosis as a multiorgan disease: obliterative portal venopathy named, cavernous portal vein transformation documented, cholangiocarcinoma risk in 10.5% (2/19) in a prospective CHF series. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 14, 2026</span></h4>
-    <p>Yönem Ö et al. <em>Am J Gastroenterol</em> 101(6):1253-1259, 2006. DOI: 10.1111/j.1572-0241.2006.00642.x. PMID: 16771946. Hacettepe University, Ankara. Prospective series, 19 CHF patients. Only 1 of 19 had pure isolated CHF — 18 of 19 had multiorgan involvement. Cavernous transformation of the portal vein documented as a named clinical entity in CHF (obliterative portal venopathy). Cholangiocarcinoma in 2 of 19 (10.5%) — CHF carries a documented malignant transformation risk. 3 patients died of CHF complications; 2 underwent liver transplantation for Caroli syndrome. Combined with the Keaveny/Mayo adult CHF series (Ann Hepatol 2024: 24 patients, median presentation age 51, 8/24 required liver transplant): CHF is a progressive multiorgan disease requiring longitudinal surveillance including cholangiocarcinoma monitoring in adults.</p>
-    <div class="links"><a href="https://doi.org/10.1111/j.1572-0241.2006.00642.x" target="_blank">Am J Gastroenterol →</a></div>
-  </div>
+<p style="font-size:13px;color:var(--grey);margin-bottom:20px;">All researchers listed have given permission or are receiving this newsletter in their capacity as active investigators in relevant fields.</p>
 
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — O-mannosylation of fibrocystin by TMEM260 at IPT domains: a fourth pathogenic mechanism class for PKHD1 missense variants; L1407R abolishes O-mannosylation and explains SHDRA renal phenotype. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Sep 22, 2026</span></h4>
-    <p>Kaynert J, Hopf C, Brand-Merseburger S, Garbers C, Pich A, Buettner FFR (corresponding). bioRxiv DOI: 10.64898/2026.09.21.753134. September 22, 2026. Hannover Medical School / University of Augsburg. Fibrocystin is O-mannosylated by TMEM260 at IPT9 (AA ~1407, confirmed), IPT7, and IPT5 (weakly). L1407R (ARPKD patient variant in IPT9) completely abolishes O-mannosylation of the adjacent threonine — the leucine at position −1 of the TMEM260 recognition motif is required for substrate recognition. TMEM260 loss-of-function causes SHDRA syndrome, whose renal anomalies phenocopy ARPKD — now explained by impaired FPC O-mannosylation. This establishes a fourth pathogenic mechanism class: (1) surface PPI disruption (Zone 1), (2) misfolding/destabilization (Zone 2-3), (3) SEA cleavage disruption, (4) O-mannosylation site abolishment (Zone 2 IPT at TMEM260 sequon −1). Our daughter's variants (His3124Tyr Zone 3, Met3642Ile SEA domain) are outside the confirmed IPT O-mannosylation sites.</p>
-    <div class="links"><a href="https://doi.org/10.64898/2026.09.21.753134" target="_blank">bioRxiv →</a></div>
-  </div>
+<div class="collab-box">
+  <strong>Researcher replies this month:</strong> Five researchers replied to our outreach in November 2026 — Sayer (Newcastle): "very helpful thanks so much" re exon skipping paper + IL17A bystander note; Chandler (UCL): "we will give it a good read with regard to the kidney/liver differences" — team reading; Wells (Penn): warm substantive reply including unpublished HA/elastin data shared with permission; Goggolidou (Wolverhampton): permission granted for newsletter citation + planning SEA domain S1 cleavage loop modelling with AlphaFold3; Melum (Oslo): "our platform would for sure be suited to answer related questions — that would require dedicated funding streams." Two funding calls identified for Melum (PSC Partners December LOI, ERDERA February 2027).
+</div>
 
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — New PKHD1 variant landscape data: consanguineous series from Jordan and Oman add homozygous Zone 3 truncating variants, confirming the two-truncating lethal phenotype class with new regional data. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 19, 2026</span></h4>
-    <p><strong>Jordan:</strong> Homozygous c.11408dup (p.Ala3804GlyfsTer9) in PKHD1 — Zone 3 frameshift at AA 3804 (PbH1-like region), premature stop at AA 3813. Female neonate diagnosed at 20 weeks gestation, died neonatally from pulmonary hypoplasia. DOI: 10.1155/crog/4656543. Al-Balqa Applied University. <strong>Oman:</strong> Six consanguineous families from Dhofar region — 5 distinct homozygous PKHD1 variants, all lethal class (3 frameshifts, 1 nonsense, 1 exon deletion). Al Alawi I et al. <em>F1000Research</em> 2026, DOI: 10.12688/f1000research.171123.2. These reports expand the global PKHD1 variant spectrum in consanguinity-enriched Middle Eastern populations. All variants are homozygous lethal class — the class associated with severe neonatal lung hypoplasia and kidney failure rather than the surviving missense compound heterozygous class associated with CHF-dominant disease.</p>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #7B2C8A;">
-    <h4>TOOL NOTE — MissenseHMM: a Hidden Markov Model combining 43 missense pathogenicity scores to annotate 70+ million variants — useful for most PKHD1 missense variants but cannot evaluate intrinsically disordered domains like the SEA domain. <span style="display:inline-block;background:#7B2C8A;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">TOOL · Nov 19, 2026</span></h4>
-    <p>Li R, Ernst J. DOI: 10.64898/2026.01.31.703062. February 2026. The tool assigns each of 70+ million human missense variants to one of 20 HMM states based on combinatorial patterns from 43 pathogenicity predictors in dbNSFP, capturing spatial context via transition parameters. State annotations enhanced individual predictors' associations with ClinVar variants and deep mutational scanning data beyond any single tool. All variants pre-annotated — lookup without rerunning predictors. <strong>Critical caveat for ARPKD-CHF:</strong> All 43 constituent predictors use protein stability frameworks. For variants in intrinsically disordered regions — such as the PKHD1 SEA domain (pLDDT 60.65, excluded from Pillai's ΔΔG analysis) — the ensemble correctly synthesizes predictor consensus but that consensus is incorrect by mechanism, not by statistics. MissenseHMM is reliable for stability-domain variants (his3124Tyr class) and unreliable for functional-domain variants (Met3642Ile SEA loop class) for the same underlying reason every individual predictor fails there.</p>
-    <div class="links"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12889460/" target="_blank">MissenseHMM PMC →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — First ARPKD case from Yakutia: autopsy-confirmed CHF + cardiac-hepatic overlap + novel fatal complication — portal hypertension driving spontaneous intestinal perforation via ischemia. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 19, 2026</span></h4>
-    <p>Munkhalova YA, Gorokhova AV, Egorova VB, Burtseva TE, Timofeeva AN. <em>Vestnik of North-Eastern Federal University Medical Sciences</em> 3(44):55-61, 2026. DOI: 10.25587/2587-5590-2026-3-55-61. NEFU + Republic Hospital No.1, Yakutsk, Russia. 7-month-old girl, born 34 weeks, antenatal Potter phenotype. <strong>Cardiac-hepatic overlap confirmed in life:</strong> ASD + PDA + pulmonary hypertension documented on echocardiography — confirming both fibrosis mechanisms operated simultaneously (zone 1 periportal CHF + zone 3 centrilobular congestion). <strong>Autopsy-confirmed CHF histology:</strong> periportal connective tissue proliferation, pseudo-lobule formation, biliary duct dilation, hepatocyte dystrophy. Portal hypertension with hepatosplenomegaly and ascites. <strong>Novel mechanism for the ARPKD literature:</strong> spontaneous small intestine perforation explicitly attributed by the authors to portal hypertension → mesenteric venous stasis → intestinal ischemia → barrier failure. Perforation → diffuse purulent peritonitis → pan-resistant sepsis → multi-organ failure → death at 7 months. The authors conclude that transplant planning must begin before uncontrolled complications make surgery impossible. This case documents a fatal complication pathway of portal hypertension in ARPKD infants that is not widely reported in the literature.</p>
-    <div class="links"><a href="https://doi.org/10.25587/2587-5590-2026-3-55-61" target="_blank">Vestnik NEFU →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — Large-scale ADPKD ureteric bud organoid drug screening identifies TLR4→NF-κB as a cystogenic pathway; TAK-242 reduces cyst size in PKD2-deficient organoids, adding to existing biliary efficacy data for this compound. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 19, 2026</span></h4>
-    <p>Vanichapol T, Wangford R, Sander V, Davidson AJ et al. <em>Kidney International</em> 110:1465-1472, Nov 2026. DOI: 10.1016/j.kint.2026.07.034. University of Auckland + Kyoto University. <strong>⚠️ ADPKD (PKD2 deficiency, collecting duct), NOT ARPKD biliary</strong> — but three cross-connections: (1) TLR4→NF-κB cystogenesis confirmed in collecting duct epithelium without immune cells — directly relevant to Kp-OMVs delivering TLR4-activating LPS to cholangiocytes (from Kp-OMV paper this issue); (2) TAK-242 now has ADPKD collecting duct organoid efficacy data alongside existing biliary obstruction + LPS model data already in the ARPKD-CHF framework; (3) Platform: 50 nephron organoids → 2000 UB organoids in 7 days, 95% cyst-forming efficiency, 10-day drug screen — same suspension culture approach applicable in concept to PKHD1-deficient biliary organoid screening. YAP1/CTGF, STAT3, and NF-κB all upregulated in PKD2−/− cysts — same pathways active in ARPKD-CHF biliary fibrosis.</p>
-    <div class="links"><a href="https://doi.org/10.1016/j.kint.2026.07.034" target="_blank">Kidney International →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>FINDING — AlphaFold2 cannot determine genotype-phenotype relationships for fibrocystin: computational limitations identified six weeks before AlphaFold3 overcame them; Wolverhampton group now collaborates with both subsequent structural teams simultaneously. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Sep 28, 2026</span></h4>
-    <p>Richards TR, Goggolidou P. "A Computational Report on Fibrocystin Structure via AlphaFold2: Considerations and Limitations for ARPKD Research." <em>Front Mol Biosci</em> 13:1877678, 2026. DOI: 10.3389/fmolb.2026.1877678. Open access. University of Wolverhampton. AlphaFold2 modelled full-length fibrocystin (4,074 amino acids). Key finding: spatial relationships between compound heterozygous variant pairs did not correlate with disease outcomes — AlphaFold2 insufficient for fibrocystin genotype-phenotype analysis. This paper established the problem that the subsequent Cockburn/Bannell and Pillai/Sayer AlphaFold3 papers addressed six weeks later. Dr Goggolidou confirmed she collaborates with both groups and is planning SEA domain S1 cleavage loop modelling with newer tools as the next stage of this work. ✅ Newsletter permission granted Nov 23, 2026.</p>
-    <div class="links"><a href="https://doi.org/10.3389/fmolb.2026.1877678" target="_blank">Front Mol Biosci →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #7B2C8A;">
-    <h4>FINDING — Minoxidil (FDA-approved, oral) reduces cyst formation via autophagy activation in PKD xenograft model; cilium-autophagy-metabolic axis identified as shared therapeutic target in both ADPKD and ARPKD organoids. <span style="display:inline-block;background:#7B2C8A;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Jan 2024</span></h4>
-    <p>Song CJ et al. "Kidney organoid models reveal cilium-autophagy metabolic axis as a therapeutic target for PKD both in vitro and in vivo." <em>Cell Stem Cell</em> 31(1):52-70.e8, Jan 2024. DOI: 10.1016/j.stem.2023.12.003. PMID: 38181751. Flagged Nov 23, 2026 (Combes AN, <em>Kidney International</em> 2026, Perspectives). Generated both PKD1-mutant (ADPKD) and PKHD1-mutant (ARPKD) kidney organoid models. Single-cell analysis revealed defective autophagy as a consistent metabolic change during cystogenesis. Autophagy activation via ATG5 overexpression OR primary cilia ablation significantly inhibited cystogenesis. PKD xenograft model (organoids implanted in vivo) spontaneously developed tubular cysts. Minoxidil (autophagy activator, FDA-approved for hypertension/hair loss) effectively attenuated cyst formation in the in vivo xenograft model. Autophagy deficiency is independently documented in fibrocystin-deficient cholangiocytes — PKHD1-specific biliary testing has not yet been done. ⚠️ Minoxidil causes fluid retention and hirsutism — both relevant to pediatric consideration.</p>
-    <div class="links"><a href="https://doi.org/10.1016/j.stem.2023.12.003" target="_blank">Cell Stem Cell →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — MCP-1 is NOT the dominant macrophage recruitment axis in ARPKD; CXCL9/CXCR3 confirmed as the relevant pathway distinguishing recruited macrophage population from homeostatic tissue-resident population. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Nusrat F, DeVette CI, Zimmerman KA. "Macrophages in polycystic kidney disease." <em>Clinical Science</em> 2026. Comprehensive review of macrophage heterogeneity in PKD. Key ARPKD-specific negative result: genetic deletion of MCP-1 in cpk mice (a rapidly progressive ARPKD model) did NOT reduce renal macrophage numbers or improve cystic disease or kidney function. This distinguishes MCP-1/CCR2 from CXCL9/CXCR3 as the relevant recruitment axis in ARPKD — MCP-1-targeted approaches would likely fail while CXCR3 inhibition (AMG-487) reduces macrophage infiltration, portal pressure, and fibrosis (Ma/Hilscher Mayo 2025). The developmental origin distinction matters: CXCL9 recruits circulating monocyte-derived macrophages specifically; AMG-487 blocks this without disrupting the homeostatic tissue-resident population.</p>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #8B0000;">
-    <h4>⭐ FINDING — First published proof that PKHD1 missense variants can disrupt splicing rather than change amino acids: c.6682G>C at the last nucleotide of exon 40 causes complete exon skipping, undetected by all standard bioinformatics tools. Functional assay is now mandated for this variant class. <span style="display:inline-block;background:#8B0000;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>"A novel PKHD1 missense variant disrupting splicing in a fetus with Caroli disease." <em>Gene</em> 1011:150340, Nov 20, 2026. DOI: 10.1016/j.gene.2026.150340. PMID: 42551719. 23-week fetus with Caroli disease + ARPKD features. Exome sequencing identified compound heterozygous PKHD1 variants including c.6682G>C (p.Glu2228Gln) — a novel variant at the last nucleotide of exon 40. Standard bioinformatics predicted an amino acid substitution. Minigene assay revealed the actual mechanism: complete exon 40 skipping (c.6491_6682del; p.Gly2164_Arg2227del) — a 192-nucleotide in-frame deletion from a β-barrel domain. AlphaFold 3 modeling predicts structural instability from this deletion. <strong>Authors conclude: "functional analysis is essential for evaluating the pathogenicity of missense variants, especially those at the last nucleotide of an exon."</strong> This establishes: (1) missense-as-splice-disruption is a confirmed pathogenic class in PKHD1; (2) minigene assay is the validated method for this class; (3) bioinformatics tools are insufficient — they systematically miss this mechanism. Directly applicable to any PKHD1 missense variant near an exon-intron boundary.</p>
-    <div class="links"><a href="https://doi.org/10.1016/j.gene.2026.150340" target="_blank">Gene →</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42551719/" target="_blank">PubMed →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #8B0000;">
-    <h4>FINDING — First reported HCC in a PKHD1 heterozygote with ductal plate malformation: a new malignancy class in the fibropolycystic spectrum, distinct from CHF-associated cholangiocarcinoma. <span style="display:inline-block;background:#8B0000;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Dayal AS, Asghar A, Nathan R. "Cystic Hepatocellular Carcinoma in a Non-Cirrhotic PKHD1 Heterozygote with a Ductal Plate Malformation: An Unreported Association in the Fibropolycystic Spectrum." AASLD TLM 2026, Abstract 4658. University of Arizona + Banner University Medical Center Phoenix. 63-year-old male, non-cirrhotic PKHD1 heterozygote with von Meyenburg complex (ductal plate malformation, segment 8) and 15 cm cystic HCC (segments III-IV). AFP 9,022 ng/mL. Comorbidities: diabetes, hyperlipidemia, hypertension. Authors propose PKHD1 heterozygosity + metabolic risk factors may lower the hepatocarcinogenesis threshold. This is mechanistically distinct from CHF-associated cholangiocarcinoma (Yönem 2006) — two different malignancy pathways in the PKHD1 disease spectrum. PKHD1 heterozygotes, once considered unaffected, are now documented to manifest ductal plate malformations and, in this case, malignant transformation. Obligate carrier parents of ARPKD children should be aware of this emerging data.</p>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #2E6B3E;">
-    <h4>FINDING — Unpublished data from the Wells lab (Penn) identifies two new mechanical portal hypertension mechanisms in ARPKD-CHF: periportal HA swelling and high elastin — both testable in the vascularized bile duct-on-a-chip. <span style="display:inline-block;background:#2E6B3E;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Personal communication, Professor Rebecca G. Wells, MD (rgwells@pennmedicine.upenn.edu), University of Pennsylvania. Shared with permission. <strong>Two findings from prior ARPKD-CHF research not yet published:</strong> (1) Direct quantification of hyaluronic acid (HA) in ARPKD-CHF tissue has never been reported. Wells' hypothesis: excess periportal HA, which is strongly hydrophilic, generates outward osmotic pressure within the rigid collagenous cuff surrounding malformed bile ducts and hypoplastic portal vein branches — mechanically compressing portal venules and elevating presinusoidal resistance without cirrhosis. This could explain the clinical paradox of severe portal hypertension in children with relatively preserved hepatic architecture. (2) Elastin is present at very high levels in ARPKD-CHF fibrosis. Combined with HA swelling, a pressurized HA-elastin sleeve around the portal triad prevents passive venous distension in response to portal blood flow, amplifying portal pressure gradients. Both mechanisms are testable using the vascularized bile duct-on-a-chip (VBDOC, Wells lab) by incorporating HA and elastin into the periductal collagen matrix and measuring hemodynamic resistance in the adjacent endothelial channel. Wells confirmed the chip design and protocols are freely available to any lab that asks.</p>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #2E6B3E;">
-    <h4>FINDING — 3D-printed scalable bile duct chip with patient-derived cholangiocytes: linerixibat validated as ASBT inhibitor, LPS induces >1,000% barrier permeability increase — a more accessible platform than PDMS lithography for biliary disease modeling. <span style="display:inline-block;background:#2E6B3E;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Krauss S, Melum E (Oslo University Hospital). "Modelling mechanisms and treatment of cholangiopathies with a bile duct on a chip." bioRxiv August 19, 2026. DOI: 10.64898/2026.08.19.745387. 3D-printed microfluidic chips (more reproducible and accessible than PDMS cast) seeded with patient-derived primary cholangiocytes from ERCP. Key findings: (1) Tight, polarized epithelial barrier established from PSC patients' cholangiocytes; (2) Verapamil inhibited MDR1 transport 66% (p=0.0004); (3) Linerixibat (clinical-stage ASBT/bile acid transporter inhibitor) inhibited cholyl-lys-fluorescein transport 57% (p=0.03) — first validation of an ASBT inhibitor in a human cholangiocyte chip; (4) LPS induced >1,000% increase in dextran permeability; (5) Biliatresone toxicity rescued by N-acetyl-L-cysteine. Authors note "minimal difference between healthy and diseased cholangiocytes when cultured as organoids" — same cell source available for ARPKD patient-derived work. Dr. Melum's group (Oslo) also provided PSC cholangiocytes to the Wells VBDOC paper. The 3D-printing approach makes this platform manufacturable in any lab without cleanroom access.</p>
-    <div class="links"><a href="https://doi.org/10.64898/2026.08.19.745387" target="_blank">bioRxiv →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — Harris and Gupta (Mayo Clinic) benchmark all PKHD1-deficient kidney organoid platforms: mouse models fail to recapitulate human ARPKD; Morizane PKHD1-/- organoids require external stimuli; PCK rat remains the primary genetic model. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Afrin H, Qamar U, Robichaud JH, Ellabbad M, Harris PC, Gupta N (Mayo Clinic). "Kidney organoid models of polycystic kidney disease: challenges and future directions." <em>Am J Physiol Renal Physiol</em> 329(1):F143-F159, July 1, 2025. DOI: 10.1152/ajprenal.00116.2025. PMID: 40499561. The Mayo Clinic group led by Dr. Peter Harris and Dr. Navin Gupta systematically benchmarks all current PKHD1 and PKD1/PKD2 organoid platforms. For ARPKD specifically: (1) Multiple Pkhd1 mutant mouse models fail to recapitulate the human developmental phenotype — inadequate renal cyst formation requiring digenic interactions for expression; (2) PKHD1-/- human kidney organoids (Morizane platform) show only marginal spontaneous cystogenesis and require external stimuli (forskolin, flow) for reproducible phenotype; (3) PCK rats remain the best genetic ARPKD model for preclinical therapeutic testing. This review identifies the same model limitation the ARPKD-CHF framework has flagged since August 2026: the absence of a human biliary/cholangiocyte PKHD1-deficient model that spontaneously recapitulates CHF. The gap between kidney and liver disease modeling in ARPKD remains open.</p>
-    <div class="links"><a href="https://doi.org/10.1152/ajprenal.00116.2025" target="_blank">Am J Physiol →</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40499561/" target="_blank">PubMed →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>FINDING — Turkish single-center cohort (23 patients) confirms hepatic complications develop and progress over time in ARPKD even when kidney disease predominates — independent hepatic disease trajectory. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Altay D, Yel S, Dursun İ, Arslan D (Erciyes University, Kayseri, Turkey). "Congenital Hepatic Fibrosis and/or Autosomal Recessive Polycystic Kidney Disease: A Single-center Experience." <em>Pediatr Gastroenterol Hepatol Nutr</em> 29(1):55-61, January 6, 2026. DOI: 10.5223/pghn.2026.29.1.55. PMID: 41567255. 23 patients — 13 with combined CHF+ARPKD, 10 with isolated ARPKD. High consanguinity (43.5%). Three patients had CHF diagnosed before ARPKD. Authors conclude: "Although kidney involvement is often predominant, hepatic complications may develop over time, particularly in patients with combined disease." This is a clinical-cohort confirmation of what the ARegPKD (304 patient) data already shows mechanistically — liver and kidney disease trajectories are independent. The small single-center design limits generalizability, but the direction is consistent with larger cohort findings. Implications: surveillance for hepatic complications should not be deferred because renal function appears stable.</p>
-    <div class="links"><a href="https://doi.org/10.5223/pghn.2026.29.1.55" target="_blank">PGHN →</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41567255/" target="_blank">PubMed →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #2E6B3E;">
-    <h4>FINDING — FPC protein contains TMEM2 (cell-surface hyaluronidase) structural homology in its G8/PbH1 domains: FPC loss may impair HA degradation on cholangiocyte surfaces, providing a molecular mechanism for periportal HA accumulation and disproportionate portal hypertension in ARPKD-CHF. <span style="display:inline-block;background:#2E6B3E;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 23, 2026</span></h4>
-    <p>Gulati A, Caldovic L, Guay-Woodford LM (Children's National / George Washington University). "Fibrocystin/polyductin (FPC): new functional insights into ARPKD pathogenesis revealed by informatics, comparative genomics, and model systems." <em>Pediatr Nephrol</em> 2026. DOI: 10.1007/s00467-025-07129-x. PMC13424714. The review notes that FPC contains two novel G8 domains followed by parallel beta-helix 1 (PbH1) repeats in its extracellular NTD — the same domain configuration as TMEM2, a confirmed cell-surface hyaluronidase. The authors propose the FPC-NTD "may have hyaluronidase-like activity as well as a carbohydrate-binding function." If confirmed, this means FPC normally helps degrade hyaluronic acid (HA) on the cholangiocyte surface and in the periportal matrix — and FPC loss would impair this clearance, leading to HA accumulation. This provides a molecular mechanism for the previously unpublished clinical observation (Wells, personal communication November 2026) that HA deposition may be unusually high in ARPKD-CHF periportal fibrosis, contributing to disproportionate portal hypertension via osmotic swelling. <strong>⚠️ Caveat: hyaluronidase activity is a structural inference from TMEM2 homology — not experimentally confirmed for FPC. The connection to portal hypertension is a testable hypothesis, not an established finding.</strong></p>
-    <div class="links"><a href="https://doi.org/10.1007/s00467-025-07129-x" target="_blank">Pediatr Nephrol →</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13424714/" target="_blank">PMC →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #8B0000;">
-    <h4>FINDING — Obeticholic acid (OCA/Ocaliva) fully withdrawn from US and EU markets: Study 747-302 failed primary endpoint (HR 1.01, p=0.954 for death/transplant/decompensation in PBC). Framework updated: linafexor (CS0159) is now the reference clinical-stage FXR agonist for pulsatile biliary strategies. OCA failure validates biomarker-vs-outcome disconnect. <span style="display:inline-block;background:#8B0000;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 30, 2026</span></h4>
-    <p>Intercept Pharmaceuticals voluntarily withdrew Ocaliva (obeticholic acid, OCA) from the US market in September 2025 following an FDA request. Study 747-302, a randomized Phase 3 trial in PBC patients inadequately controlled on UDCA, failed to show any difference from placebo on the primary composite endpoint of death, liver transplant, or hepatic decompensation (HR 1.01, 95% CI 0.68–1.51, p=0.954). The FDA placed a clinical hold on all OCA trials and cited serious liver injury in trial participants without cirrhosis. The EMA subsequently recommended revoking OCA's conditional marketing authorization in the EU. OCA is no longer available as a clinical comparator in any cholestatic biliary disease indication.</p>
-    <p><strong>Framework implications for ARPKD-CHF research:</strong> (1) Any pulsatile FXR experimental protocol referencing OCA should substitute linafexor (CS0159), which has an active Phase 3 PBC trial (NCT07282353) and positive Phase 2 EASL 2026 data. (2) The OCA failure is a direct clinical demonstration of the biomarker-vs-outcome disconnect documented in Hypothesis 4 of this framework — ALP and bilirubin improved on OCA but hard clinical outcomes (death, transplant, decompensation) did not. This exact disconnect is what the framework predicts will occur in ARPKD-CHF if single serum biomarkers are used without concurrent hemodynamic assessment. (3) The withdrawal does not invalidate the pulsatile FXR strategy — OCA failed as a continuous daily agonist in PBC, not as a pulsatile agent in a biliary fibrosis model. The mechanism remains valid; the compound and dosing schedule were the problem.</p>
-    <div class="links"><a href="https://www.ema.europa.eu/en/news/ema-recommends-revoking-conditional-marketing-authorisation-ocaliva" target="_blank">EMA decision →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #0d3b6e;">
-    <h4>⭐ FINDING — First peer-reviewed human liver biopsy confirms in vivo adenine base editing: 54-57% allele correction at the DNA level in AATD patient, no off-target effects, no bystander edits. Same chemistry as His3124Tyr (c.9370C>T) correction in PKHD1. <span style="display:inline-block;background:#0d3b6e;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⭐ FINDING · Nov 30, 2026</span></h4>
-    <p>Hannover Medical School researchers published the first peer-reviewed histological confirmation of in vivo adenine base editing in a human liver. A percutaneous liver biopsy from a patient treated with BEAM-302 (Beam Therapeutics, LNP-delivered ABE targeting the SERPINA1 Z mutation) showed 54% (Sanger) and 57% (Illumina) gene correction at the DNA level — with no bystander edits, no off-target effects, and no hepatic inflammation. D-PAS staining confirmed reduced AAT aggregate burden. This is the first tissue-level DNA evidence of in vivo ABE efficiency in a human liver, distinct from the blood-based protein data reported at ERS September 2026. The investigators plan to adapt the platform for other hereditary liver disorders by 2027.</p>
-    <p><strong>ARPKD-CHF Track A implication:</strong> BEAM-302 targets the SERPINA1 Z mutation (c.1096G>A, p.Glu342Lys) — an A→G correction on the antisense strand via adenine base editor. His3124Tyr (c.9370C>T) requires the same chemistry: an A→G correction on the antisense strand. The 54-57% DNA-level allele correction achieved at the lowest planned dose is directly relevant because Pillai et al. (CSBJ November 2026) confirmed that biliary disease severity does not follow protein dosage (p=0.27) — partial restoration of fibrocystin in cholangiocytes may be sufficient to interrupt the pSTAT3→SPP1 biliary cascade even if not all hepatocytes are corrected.</p>
-    <div class="links"><a href="https://www.eurekalert.org/news-releases/1150159" target="_blank">EurekAlert →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #8B0000;">
-    <h4>⚠️ SAFETY FLAG — In vivo liver gene editing triggers class-wide hepatotoxicity: MHC Class I hepatitis confirmed in human liver biopsy after AAV therapy; ALT above normal = standard contraindication; most ARPKD-CHF patients would be excluded from standard gene therapy trials under current protocols. lonvo-z (CRISPR-Cas9 for HAE) receives FDA priority review — PDUFA date March 10, 2027. <span style="display:inline-block;background:#8B0000;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">⚠️ SAFETY FLAG · Nov 30, 2026</span></h4>
-    <p><strong>Gene therapy liver safety class warning:</strong> Miesbach W, Cardinale V. "Beyond transaminitis: liver biopsy redefines human gene therapy hepatotoxicity." <em>Haematologica</em>, July 30, 2026. DOI: 10.3324/haematol.2026.301579. Transjugular liver biopsy of valoctocogene roxaparvovec (approved AAV5-FVIII, hemophilia A) patients during active hepatotoxicity confirmed: (1) MHC Class I-mediated hepatitis — CD8+ T cell immune response against AAV capsid-transduced hepatocytes, now confirmed in human liver tissue for the first time; (2) ER stress from high transgene load — both mechanisms coexist. Expert guidance establishes: <strong>ALT above ULN = absolute contraindication to AAV liver gene therapy; METAVIR 3-4 fibrosis = contraindication.</strong> This is a class-wide standard across AAV and LNP liver delivery platforms. ARPKD-CHF patients chronically have mildly elevated ALT from periportal fibrosis and cholangitis — most would be excluded from standard trial enrollment. The nex-z (Intellia, transthyretin amyloidosis) CRISPR program faced a clinical hold after a patient was hospitalized for liver complications; hold lifted March 2026 with enhanced ALT/AST monitoring and steroid protocols. Any ARPKD-CHF gene therapy IND must include liver disease-adapted enrollment criteria and monitoring protocols from the outset.</p>
-    <p><strong>Regulatory milestone:</strong> Intellia's lonvo-z (lonvoguran ziclumeran, CRISPR-Cas9 targeting KLKB1 in liver for hereditary angioedema) received FDA priority review acceptance — PDUFA target action date March 10, 2027. If approved, lonvo-z will be the first authorized in vivo CRISPR-Cas liver editing therapy — a regulatory precedent directly relevant to any future PKHD1 ABE Track A BLA. Phase 3 HAELO trial: 87% reduction in HAE attacks vs placebo; 62% attack-free at 6 months vs 11% placebo. Grade 2 ALT elevation in one patient, resolved spontaneously within one week.</p>
-    <div class="links"><a href="https://haematologica.org/article/view/14332/80668" target="_blank">Haematologica safety paper →</a> · <a href="https://crisprmedicinenews.com/news/fda-grants-lonvo-z-priority-review/" target="_blank">lonvo-z priority review →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #1a5c96;">
-    <h4>FINDING — Warsaw ARPKD cohort (Children's Memorial Health Institute, Liebau collaboration): portal hypertension in 71% of 17 molecularly confirmed patients; EVL in 56% of those with varices; FibroScan >6.9 kPa validated for significant fibrosis in ARPKD children. <span style="display:inline-block;background:#1a5c96;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FINDING · Nov 30, 2026</span></h4>
-    <p>Two papers from the Children's Memorial Health Institute (Instytut "Pomnik"), Warsaw, Poland, in collaboration with Max Liebau (Cologne/Aachen). <strong>Paper 1:</strong> Wicher D, Grenda R, Teisseyre M, Szymczak M, Halat-Wolska P, Jurkiewicz D, Liebau MC, et al. "Occurrence of Portal Hypertension and Its Clinical Course in Patients With Molecularly Confirmed Autosomal Recessive Polycystic Kidney Disease (ARPKD)." <em>Front Pediatr</em> 8:591379, November 12, 2020. DOI: 10.3389/fped.2020.591379. 17 patients, ages 2.5–42 years, all with biallelic PKHD1 pathogenic variants confirmed. Any portal hypertension symptom in 71% (12/17); decreased portal flow (&lt;16 cm/s) in 56%; esophageal varices confirmed endoscopically; EVL performed at least once in 9 patients. Most frequent variant: c.107C>T, p.Thr36Met (9/17) — a Polish founder variant. Conclusion: "Complications of portal hypertension may occur early in life." <strong>Paper 2:</strong> Wicher D, Jankowska I, Lipiński P et al. "Transient Elastography for Detection of Liver Fibrosis in Children With ARPKD." <em>Front Pediatr</em> 6:422, January 2019. DOI: 10.3389/fped.2018.00422. 21 pediatric ARPKD patients + 20 controls. FibroScan cutoff >6.9 kPa for significant fibrosis (METAVIR ≥2) in ARPKD children — the first ARPKD-specific elastography calibration. Hepatologist: Irena Jankowska. Contact: Dorota Wicher (d.wicher@ipczd.pl).</p>
-    <div class="links"><a href="https://doi.org/10.3389/fped.2020.591379" target="_blank">Front Pediatr 2020 →</a> · <a href="https://doi.org/10.3389/fped.2018.00422" target="_blank">Front Pediatr 2019 →</a></div>
-  </div>
-
-  <div class="finding-card" style="border-left:6px solid #555;">
-    <h4>NOTE — Research Hypotheses section added to framework: five cross-cutting testable hypotheses with named interventions, falsification tests, and best-positioned investigators. Framework now has Part A (Priority Experiments) and Part B (Strategic Hypotheses) merged under a single navigation heading. <span style="display:inline-block;background:#555;color:#fff;font-size:11px;padding:2px 8px;border-radius:4px;margin-left:8px;font-family:Arial,sans-serif;vertical-align:middle;">FRAMEWORK UPDATE · Nov 23, 2026</span></h4>
-    <p>The ARPKD-CHF research framework has been restructured to include a dedicated Research Hypotheses section — five cross-cutting, mechanism-matched hypotheses that synthesize evidence from across the framework into named, testable claims with specific interventions and falsification conditions: (H1) Plasmin-mediated biliary basement membrane degradation as a therapeutic target — tranexamic acid in Pkhd1del4/del4; (H2) Pulsatile FXR + STAT3-SPP1 dual-axis strategy — additive vs synergistic test; (H3) Intra-arterial peribiliary plexus + αvβ6 delivery for cholangiocyte-specific targeting; (H4) Composite hemodynamic + biomarker panel required for ARPKD-CHF progression monitoring; (H5) Mechanism-matched rescue by variant class — stability vs cleavage vs ESE disruption. Each hypothesis includes a falsification test stating explicitly what result would disprove it. Full framework: <a href="https://johnson7707.github.io/arpkd-research" target="_blank">johnson7707.github.io/arpkd-research</a></p>
-    <div class="links"><a href="https://johnson7707.github.io/arpkd-research#priorities" target="_blank">View Research Hypotheses →</a></div>
-  </div>
-
-  <div class="placeholder">
-    <div class="ph-label">Issue 5 in progress — finalizes December 1, 2026</div>
-    <div>42 findings logged · Last added: November 30, 2026 · Session Nov 14-19: Iowa adult ARPKD cohort, Prime editing first-in-human, Liang/Tam metformin-LGR5, CXCL9 reverse zonation/AMG-487, Kp-OMV biliary senescence, cardiac-hepatic congestion, IL17A/PKHD1 bystander safety, CDK1/Wnt double-edged, Lutolf tubular biliary chip, SGLT2 three-mechanism safety update, Yönem CHF multiorgan/OPV, Buettner O-mannosylation</div>
-  </div>
-
-  <p style="font-size:13px;color:var(--grey);margin-top:16px;font-style:italic;">All findings from this period will also be incorporated in the full research document. <a href="https://johnson7707.github.io/arpkd-research?utm_source=nov2026_newsletter&utm_medium=email&utm_campaign=nov2026">View the full research document →</a></p>
-
-  <hr>
-
-  <!-- NETWORK SECTION -->
-  <a id="network"></a>
-  <h2 style="font-size:20px;color:var(--navy);margin:32px 0 16px 0;font-family:Arial,sans-serif;">Research Network — 71 Investigators · 13 Countries</h2>
-  <p style="font-size:13px;color:var(--grey);margin-bottom:20px;">All researchers listed have given permission or are receiving this newsletter in their capacity as active investigators in relevant fields.</p>
-
-  <!-- NETWORK NOTE: 7th SIGN conference -->
-  <div style="border:1px solid var(--border,#d0dae8);border-left:4px solid var(--blue,#1a5c96);background:var(--lightgrey,#f4f6f9);border-radius:6px;padding:16px 20px;margin:24px 0;">
-    <div style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey,#555);margin-bottom:6px;">Network note</div>
-    <h4 style="font-size:17px;color:var(--navy,#0d3b6e);margin:0 0 8px 0;">7th SIGN conference &mdash; March 19&ndash;21, 2027, San Sebasti&aacute;n, Spain</h4>
-    <p style="font-size:15px;margin:0 0 8px 0;">The Society for Image-Guided Neurointerventions (SIGN), founded in 2018, will hold its 7th conference at Palacio Miramar in Donostia&ndash;San Sebasti&aacute;n, in collaboration with CIC biomaGUNE. Its leadership includes University of Maryland investigators Dr. Piotr Walczak and Professor Miroslaw Janowski, whose hepatic-artery delivery work appeared in Issue 3.</p>
-    <p style="font-size:15px;margin:0 0 8px 0;">The society&rsquo;s focus is image-guided drug delivery to the brain and spinal cord rather than liver or kidney disease. It is included here at the organizers&rsquo; request and is not an endorsement.</p>
-    <p style="margin:12px 0;"><a href="https://www.neurosignsociety.org/sign2027" target="_blank" rel="noopener"><img src="sign2027-flyer.png" alt="Save-the-date flyer for the 7th annual SIGN conference, March 19–21, 2027, Donostia–San Sebastián, Spain, with the registration address www.neurosignsociety.org" width="300" style="max-width:100%;height:auto;display:block;border-radius:4px;border:1px solid #d0dae8;"></a></p>
-  <p style="font-size:15px;margin:0;"><a href="https://www.neurosignsociety.org/sign2027" target="_blank" rel="noopener">Conference page and registration &rarr;</a></p>
-  </div>
+<div class="collab-box">
+  <strong>New network additions this month:</strong> Prof. Espen Melum (Oslo University Hospital) — PSC biliary immunology, CD226-NECTIN2 cholangiocyte immunology (J Hepatol 2026), 3D-printed bile duct chip (Krauss/Melum bioRxiv 2026), provided PSC cholangiocytes to Wells VBDOC. Dr. Dorota Wicher + Dr. Irena Jankowska + team (Children's Memorial Health Institute, Warsaw) — largest Polish ARPKD clinical cohort, Liebau collaboration, portal hypertension outcomes data. Dr. Greg Tietjen + Jenna DiRito (Revalia Bio, New Haven CT) — ex vivo human organ perfusion platform (Orpheus) for drug delivery testing in living kidney and liver tissue; National Kidney Foundation investor; Yale-adjacent location. Total network: 68 investigators across 14 countries (Poland added this month).
+</div>
 
 </div><!-- end container -->
 
 <footer>
-  <div>ARPKD Research Network · Issue 4 (In Progress) · November 2026</div>
+  <div>ARPKD Research Network · Issue 5 · December 2026</div>
   <div style="margin-top:8px;">Nathan and Flora Johnson · <a href="mailto:nathaniel_johnson@yahoo.com">nathaniel_johnson@yahoo.com</a></div>
-  <div style="margin-top:8px;"><a href="https://johnson7707.github.io/arpkd-research?utm_source=nov2026_newsletter&utm_medium=email&utm_campaign=nov2026">View Research Document →</a> &nbsp;·&nbsp; <a href="https://johnson7707.github.io/arpkd-research/October2026.html">View Issue 3 →</a></div>
+  <div style="margin-top:8px;"><a href="https://johnson7707.github.io/arpkd-research?utm_source=dec2026_newsletter&utm_medium=email&utm_campaign=dec2026">View Research Document →</a> &nbsp;·&nbsp; <a href="https://johnson7707.github.io/arpkd-research/November2026.html">View Issue 4 →</a></div>
   <div style="margin-top:16px;font-size:11px;color:#6a8aaa;">To unsubscribe, reply to nathaniel_johnson@yahoo.com. All personal communications included only with explicit written permission.</div>
 </footer>
 
 <script>
-  // Update days until send
-  const sendDate = new Date('2026-11-01');
-  const today = new Date();
-  const days = Math.max(0, Math.ceil((sendDate - today) / (1000 * 60 * 60 * 24)));
-  document.getElementById('days-count').textContent = days;
-
-  // Sidebar active state on scroll
   const sections = document.querySelectorAll('a[id]');
   const sideLinks = document.querySelectorAll('#sidebar a');
   const observer = new IntersectionObserver((entries) => {
