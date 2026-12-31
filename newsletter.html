@@ -13,9 +13,16 @@
 <title>ARPKD Research Network — Newsletter Archive</title>
 <style>
   :root {
-    --navy: #0d3b6e; --blue: #1a5c96; --green: #1B5E20;
-    --lightgreen: #E8F5E9; --grey: #555; --lightgrey: #f4f6f9;
-    --border: #d0dae8; --text: #1a1a2e; --amber: #b45309; --lightamber: #fffbeb;
+    --navy: #0d3b6e;
+    --blue: #1a5c96;
+    --green: #1B5E20;
+    --lightgreen: #E8F5E9;
+    --grey: #555;
+    --lightgrey: #f4f6f9;
+    --border: #d0dae8;
+    --text: #1a1a2e;
+    --amber: #b45309;
+    --lightamber: #fffbeb;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Georgia', serif; color: var(--text); background: #fff; line-height: 1.7; font-size: 16px; }
@@ -34,12 +41,10 @@
   h2 { font-size: 20px; color: var(--navy); border-bottom: 2px solid var(--border); padding-bottom: 10px; margin: 48px 0 24px; font-weight: normal; letter-spacing: 0.02em; }
   .issue-card { border: 1px solid var(--border); border-radius: 6px; padding: 28px 32px; margin-bottom: 20px; transition: box-shadow 0.2s, border-color 0.2s; }
   .issue-card:hover { box-shadow: 0 4px 16px rgba(13,59,110,0.10); border-color: var(--blue); }
-  .issue-card.current { border-left: 4px solid #d97706; background: var(--lightamber); }
   .issue-card.latest { border-left: 4px solid var(--blue); }
-  .issue-card.sent { border-left: 4px solid var(--border); }
+  .issue-card.sent { border-left: 4px solid #94a3b8; }
   .issue-meta { font-family: 'Arial', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); margin-bottom: 8px; }
   .issue-badge { display: inline-block; font-family: 'Arial', sans-serif; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 3px; margin-left: 8px; vertical-align: middle; }
-  .badge-current { background: #fef3c7; color: #92400e; }
   .badge-latest { background: var(--lightgreen); color: var(--green); }
   .badge-sent { background: #e0e7ef; color: var(--navy); }
   .issue-title { font-size: 19px; color: var(--navy); margin-bottom: 10px; font-weight: normal; line-height: 1.4; }
@@ -48,9 +53,7 @@
   .issue-stat { font-family: 'Arial', sans-serif; font-size: 12px; color: var(--grey); }
   .issue-stat strong { color: var(--navy); font-size: 15px; display: block; }
   .issue-link { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; font-family: 'Arial', sans-serif; font-size: 13px; padding: 8px 20px; border-radius: 3px; transition: background 0.2s; }
-  .issue-link:hover { background: var(--blue); }
-  .issue-link.secondary { background: transparent; color: var(--navy); border: 1px solid var(--border); margin-left: 10px; }
-  .issue-link.secondary:hover { border-color: var(--blue); color: var(--blue); }
+  .issue-link:hover { background: var(--blue); color: #fff; }
   .about-box { background: var(--lightgrey); border-left: 4px solid var(--blue); padding: 24px 28px; margin: 36px 0; font-size: 15px; line-height: 1.7; }
   .about-box p + p { margin-top: 12px; }
   .about-box a { color: var(--blue); }
@@ -81,7 +84,7 @@
   <div class="stats">
     <div class="stat"><div class="num">68</div><div class="label">Investigators</div></div>
     <div class="stat"><div class="num">14</div><div class="label">Countries</div></div>
-    <div class="stat"><div class="num">5</div><div class="label">Issues</div></div>
+    <div class="stat"><div class="num">6</div><div class="label">Issues</div></div>
     <div class="stat"><div class="num">2026</div><div class="label">Founded</div></div>
   </div>
 </header>
@@ -89,60 +92,73 @@
 <div class="container">
 
   <div class="about-box">
-    <p>This newsletter documents our systematic research effort into ARPKD with congenital hepatic fibrosis (CHF). We track the global research landscape, identify therapeutic candidates, map cross-connections between findings, and maintain a network of 68 investigators across 14 countries working on biliary disease, gene therapy, liver organoids, and PKD biology.</p>
-    <p>All issues are freely available below. To receive future issues by email, contact <a href="mailto:nathaniel_johnson@yahoo.com">nathaniel_johnson@yahoo.com</a>.</p>
+    <p>This newsletter documents our systematic research effort into ARPKD with congenital hepatic fibrosis (CHF) and portal hypertension. We track the global research landscape, identify therapeutic candidates, map cross-connections between findings, and maintain a network of 68 investigators across 14 countries working on biliary disease, gene therapy, liver organoids, and PKD biology.</p>
+    <p>All issues are freely available below. To receive future issues by email, contact <a href="mailto:nathaniel_johnson@yahoo.com">nathaniel_johnson@yahoo.com</a>. The full research framework is at <a href="https://johnson7707.github.io/arpkd-research">johnson7707.github.io/arpkd-research</a>.</p>
   </div>
 
   <h2>📬 All Issues</h2>
 
-  <!-- ISSUE 5 — DECEMBER 2026 — SENDING TODAY -->
-  <div class="issue-card current">
-    <div class="issue-meta">December 2026 · Issue 5 <span class="issue-badge badge-current">Sending December 1, 2026</span></div>
-    <div class="issue-title">First Human Liver Biopsy Confirms Base Editing · PKHD1 Exon Skipping Proven · Metformin as Biliary Progenitor Regenerator · Class-Wide Gene Therapy Safety Warning</div>
-    <div class="issue-desc">The first peer-reviewed human liver biopsy confirming in vivo adenine base editing shows 54–57% allele correction with no off-target effects — identical chemistry to His3124Tyr correction in PKHD1. A minigene assay proves missense variants at the last nucleotide of a PKHD1 exon cause complete exon skipping, undetected by all standard bioinformatics tools — a systematically missed class of ASO targets. Metformin reactivates LGR5+ biliary progenitor cells via HK1-glycolysis-dependent epigenesis, with a proposed experiment using PCK rat cells and freely available chip platforms. A class-wide liver safety signal from AAV gene therapy trials — ALT above ULN is an absolute contraindication — would exclude most ARPKD-CHF patients from standard gene therapy trial enrollment under current protocols.</div>
+  <!-- ISSUE 6 — LATEST -->
+  <div class="issue-card latest">
+    <div class="issue-meta">January 2027 · Issue 6 <span class="issue-badge badge-latest">Latest Issue</span></div>
+    <div class="issue-title">CDK1 Convergence Confirmed Four Times · LNP Cholangiocyte Delivery Problem Mapped · Pravastatin Halts Polycystic Liver Disease via Mitochondrial Mechanism</div>
+    <div class="issue-desc">Four independent datasets converge on CDK1 as the downstream therapeutic hub of fibrocystin loss — across mouse transcriptomics, Kupffer cell proteomics, VPS34 signaling, and statin biology. A perspective paper maps the three-barrier problem for cholangiocyte-targeted LNP gene therapy (KC sequestration, protein corona, absent biliary surface address). DIVERT decoy nanoparticles reduce KC sequestration 43% — with a critical unresolved gap in ARPKD-CHF where KCs are pre-activated. Pravastatin halts polycystic liver disease in PCK rat via mitochondrial cholesterol reprogramming. Five open questions from December's convergence.</div>
     <div class="issue-findings">
-      <div class="issue-stat"><strong>42</strong>Findings</div>
+      <div class="issue-stat"><strong>4</strong>Findings</div>
+      <div class="issue-stat"><strong>5</strong>Open Questions</div>
       <div class="issue-stat"><strong>68</strong>Investigators</div>
-      <div class="issue-stat"><strong>14</strong>Countries</div>
-      <div class="issue-stat"><strong>Dec 1, 2026</strong>Send Date</div>
+      <div class="issue-stat"><strong>Jan 2027</strong>Sent</div>
+    </div>
+    <a href="January2027.html" class="issue-link">Read Issue 6 →</a>
+  </div>
+
+  <!-- ISSUE 5 -->
+  <div class="issue-card sent">
+    <div class="issue-meta">December 2026 · Issue 5 <span class="issue-badge badge-sent">Sent Dec 1, 2026</span></div>
+    <div class="issue-title">42 Findings — Splicing Biology · Fibrocystin Architecture · Gene Therapy Safety · Metformin Biliary Regeneration · OCA Withdrawn</div>
+    <div class="issue-desc">Complete fibrocystin molecular architecture published (108×36×8 nm serpentine model). First proof that PKHD1 missense variants can disrupt splicing undetected by all bioinformatics tools. First peer-reviewed human liver biopsy confirming in vivo adenine base editing (54–57% correction, no off-target effects). OCA/Ocaliva fully withdrawn from US and EU markets — linafexor is now the reference FXR agonist. Metformin drives biliary regeneration via HK1-glycolysis/LGR5 reactivation. AAV hepatotoxicity class-wide safety signal: MHC Class I hepatitis confirmed in human biopsy — standard exclusion criteria would exclude most ARPKD-CHF patients. Five researcher replies: Sayer, Chandler, Wells, Goggolidou, Melum.</div>
+    <div class="issue-findings">
+      <div class="issue-stat"><strong>42</strong>Findings Sent</div>
+      <div class="issue-stat"><strong>10</strong>Added Dec 6</div>
+      <div class="issue-stat"><strong>68</strong>Investigators</div>
+      <div class="issue-stat"><strong>Dec 1, 2026</strong>Sent</div>
     </div>
     <a href="December2026.html" class="issue-link">Read Issue 5 →</a>
   </div>
 
-  <!-- ISSUE 4 — NOVEMBER 2026 — SENT -->
-  <div class="issue-card latest">
-    <div class="issue-meta">November 2026 · Issue 4 <span class="issue-badge badge-latest">Most Recent Sent</span></div>
-    <div class="issue-title">Clinical AAV Capsids Reach Hepatocytes, Not Cholangiocytes · A Pkhd1 Mouse Shows Immune-Driven Bile Duct Disease · Twelve Open Questions for the Field</div>
-    <div class="issue-desc">Issue 4 corrects the AAV safety statement in Issue 3 and reports the first human-liver capsid screen: standard clinical capsids reach hepatocytes well and cholangiocytes poorly. It adds a Pkhd1-dependent mouse model of immune-driven cholangitis, new work on whether PKHD1 variants change splicing, genotype–phenotype studies in children with Caroli syndrome, early data on a cAMP-lowering drug, and a new Open Questions section with twelve questions for the research community. Sent to 66 investigators across 13 countries on November 2, 2026.</div>
+  <!-- ISSUE 4 -->
+  <div class="issue-card sent">
+    <div class="issue-meta">November 2026 · Issue 4 <span class="issue-badge badge-sent">Sent Nov 2, 2026</span></div>
+    <div class="issue-title">Cholangiocyte Atlas · SPP1 Therapeutic Proof-of-Concept · LGR5+ Progenitor Depletion · Biliary Chip Platforms</div>
+    <div class="issue-desc">First cholangiocyte-specific RNA atlas confirms PKHD1 as the 22nd most cholangiocyte-specific gene in the human liver — explaining why ARPKD specifically destroys bile ducts. Cholangiocyte-specific AAV8 SPP1 knockdown reduces fibrosis in Pkhd1Δ3-4 mice — first published therapeutic intervention in ARPKD-CHF. LGR5+ periportal progenitor cells depleted in PKHD1-deficient cholangiocytes. 3D-printed bile duct on a chip validated with patient-derived cholangiocytes. Network reaches 60+ investigators across 14 countries.</div>
     <div class="issue-findings">
-      <div class="issue-stat"><strong>2</strong>Key Findings</div>
-      <div class="issue-stat"><strong>40</strong>Also Noted</div>
-      <div class="issue-stat"><strong>12</strong>Open Questions</div>
-      <div class="issue-stat"><strong>66</strong>Investigators</div>
+      <div class="issue-stat"><strong>~15</strong>Findings</div>
+      <div class="issue-stat"><strong>60+</strong>Investigators</div>
+      <div class="issue-stat"><strong>14</strong>Countries</div>
       <div class="issue-stat"><strong>Nov 2, 2026</strong>Sent</div>
     </div>
     <a href="November2026.html" class="issue-link">Read Issue 4 →</a>
   </div>
 
-  <!-- ISSUE 3 — OCTOBER 2026 — SENT -->
+  <!-- ISSUE 3 -->
   <div class="issue-card sent">
-    <div class="issue-meta">October 2026 · Issue 3 <span class="issue-badge badge-sent">Sent</span></div>
-    <div class="issue-title">Gene Therapy Reaches Human Liver · Biliary Fibrosis Mechanism Genetically Proven · FDA Approves First Pediatric Ultra-Rare Liver Gene Therapy</div>
-    <div class="issue-desc">The world's first in vivo liver base editing Phase 1 trial demonstrates sustained gene correction — direct proof-of-concept for PKHD1 base editing in humans. A landmark paper genetically proves the obligate cholangiocyte fibrosis mediator via knockout in over 1,000 patients across four cohorts. FDA grants accelerated approval for the first pediatric ultra-rare liver gene therapy using a surrogate endpoint — the regulatory template ARPKD-CHF programs need. Sent October 1, 2026.</div>
+    <div class="issue-meta">October 2026 · Issue 3 <span class="issue-badge badge-sent">Sent Oct 1, 2026</span></div>
+    <div class="issue-title">Gene Therapy Reaches Human Liver · Biliary Fibrosis Mechanism Genetically Proven · First Pediatric Ultra-Rare Liver Gene Therapy FDA Approved</div>
+    <div class="issue-desc">The world's first in vivo liver base editing Phase 1 trial demonstrates 74% sustained gene correction at 24 weeks — direct proof-of-concept for PKHD1 base editing in humans. A landmark Nature Metabolism paper genetically proves p38γ/δ as the obligate cholangiocyte fibrosis mediator across 1,003 patients in four cohorts. FDA grants accelerated approval for the first pediatric ultra-rare liver gene therapy using a surrogate endpoint — the regulatory template ARPKD-CHF programs need. Network expanded to 52+ investigators.</div>
     <div class="issue-findings">
-      <div class="issue-stat"><strong>8</strong>Key Findings</div>
-      <div class="issue-stat"><strong>6</strong>Also Noted</div>
-      <div class="issue-stat"><strong>45</strong>Investigators</div>
+      <div class="issue-stat"><strong>~20</strong>Findings</div>
+      <div class="issue-stat"><strong>52+</strong>Investigators</div>
+      <div class="issue-stat"><strong>13</strong>Countries</div>
       <div class="issue-stat"><strong>Oct 1, 2026</strong>Sent</div>
     </div>
     <a href="October2026.html" class="issue-link">Read Issue 3 →</a>
   </div>
 
-  <!-- ISSUE 2 — SEPTEMBER 2026 — SENT -->
+  <!-- ISSUE 2 -->
   <div class="issue-card sent">
-    <div class="issue-meta">September 2026 · Issue 2 <span class="issue-badge badge-sent">Sent</span></div>
+    <div class="issue-meta">September 2026 · Issue 2 <span class="issue-badge badge-sent">Sent Sep 4, 2026</span></div>
     <div class="issue-title">SPTAN1/RAC1 Confirmed in Human ARPKD · SPP1 Fifth Independent Confirmation · Primary Biliary Basement Membrane Defect Identified</div>
-    <div class="issue-desc">Morizane's lab confirms SPTAN1/RAC1 in human ARPKD kidney organoids. SPP1 receives its fifth independent confirmation as a biliary fibrosis mediator. Waddell and Boulter (Edinburgh) identify the primary ECM defect in ARPKD biliary disease — laminin and collagen IV loss from the basement membrane preceding fibrosis. Sent to 43 investigators across 12 countries on September 4, 2026.</div>
+    <div class="issue-desc">Morizane's lab confirms SPTAN1/RAC1 in human ARPKD kidney organoids. SPP1 receives its fifth independent confirmation as a biliary fibrosis mediator. Waddell and Boulter (Edinburgh) identify the primary ECM defect in ARPKD biliary disease — laminin and collagen IV loss from the basement membrane preceding fibrosis. 57 findings logged since Issue 1. Sent to 43 investigators across 12 countries.</div>
     <div class="issue-findings">
       <div class="issue-stat"><strong>57</strong>Findings Logged</div>
       <div class="issue-stat"><strong>12</strong>Featured</div>
@@ -152,9 +168,21 @@
     <a href="September2026.html" class="issue-link">Read Issue 2 →</a>
   </div>
 
+  <!-- ISSUE 1 -->
+  <div class="issue-card sent">
+    <div class="issue-meta">August 2026 · Issue 1 <span class="issue-badge badge-sent">Sent Aug 10, 2026</span></div>
+    <div class="issue-title">Launch Issue — TGR5 Hepatic Cyst Reduction · SPP1/OPN Cascade · Complete Biliary Delivery Strategy · Variant Analysis</div>
+    <div class="issue-desc">The launch issue of the ARPKD Research Network newsletter — 14 key findings from the first systematic mapping of the ARPKD-CHF research landscape. TGR5 agonism achieves 45% hepatic cyst reduction in PCK rat. SPP1/OPN identified as the central biliary fibrosis cascade node. Complete biliary delivery strategy mapped (KRT19+ ERCP + ABEmax). Full PKHD1 variant analysis for His3124Tyr and Met3642Ile. Sent to 12 investigators.</div>
+    <div class="issue-findings">
+      <div class="issue-stat"><strong>14</strong>Key Findings</div>
+      <div class="issue-stat"><strong>12</strong>Investigators</div>
+      <div class="issue-stat"><strong>Aug 10, 2026</strong>Sent</div>
+    </div>
+  </div>
+
   <div class="subscribe-box">
     <h3>Receive Future Issues</h3>
-    <p>Each issue is sent monthly to investigators, clinicians, and families working on or affected by ARPKD. All backgrounds welcome.</p>
+    <p>Each issue is sent monthly to investigators, clinicians, and families working on or affected by ARPKD biliary disease. All backgrounds welcome.</p>
     <a href="mailto:nathaniel_johnson@yahoo.com?subject=Subscribe to ARPKD Research Newsletter">Request to Subscribe →</a>
   </div>
 
@@ -165,10 +193,9 @@
   <div style="margin-top:8px;">Nathan and Flora Johnson · <a href="mailto:nathaniel_johnson@yahoo.com">nathaniel_johnson@yahoo.com</a></div>
   <div style="margin-top:8px;">
     <a href="https://johnson7707.github.io/arpkd-research">Research Document</a> &nbsp;·&nbsp;
+    <a href="January2027.html">Issue 6 (Jan 2027)</a> &nbsp;·&nbsp;
     <a href="December2026.html">Issue 5 (Dec 2026)</a> &nbsp;·&nbsp;
-    <a href="November2026.html">Issue 4 (Nov 2026)</a> &nbsp;·&nbsp;
-    <a href="October2026.html">Issue 3 (Oct 2026)</a> &nbsp;·&nbsp;
-    <a href="September2026.html">Issue 2 (Sep 2026)</a>
+    <a href="November2026.html">Issue 4 (Nov 2026)</a>
   </div>
   <div style="margin-top:16px;font-size:11px;color:#6a8aaa;">To unsubscribe from email updates, reply to nathaniel_johnson@yahoo.com. All personal communications included only with explicit written permission.</div>
 </footer>
@@ -177,6 +204,10 @@
   <span>This site uses Google Analytics to measure traffic. No personally identifiable information is collected. <a href="https://policies.google.com/privacy" target="_blank" style="color:#7eb8f7;">Learn more</a></span>
   <button onclick="document.getElementById('cookie-notice').style.display='none';localStorage.setItem('cookieAccepted','1');" style="background:#1E7C4A;color:#fff;border:none;padding:6px 16px;border-radius:4px;cursor:pointer;font-size:13px;white-space:nowrap;">Got it</button>
 </div>
-<script>if(!localStorage.getItem('cookieAccepted')){document.getElementById('cookie-notice').style.display='flex';}</script>
+<script>
+  if(!localStorage.getItem('cookieAccepted')){
+    document.getElementById('cookie-notice').style.display='flex';
+  }
+</script>
 </body>
 </html>
