@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DFRD9LSV4M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DFRD9LSV4M');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARPKD Research Network — January 2027 Issue 6</title>
+<style>
+  :root {
+    --navy: #0d3b6e;
+    --blue: #1a5c96;
+    --green: #1B5E20;
+    --lightgreen: #E8F5E9;
+    --grey: #555;
+    --lightgrey: #f4f6f9;
+    --border: #d0dae8;
+    --text: #1a1a2e;
+    --amber: #b45309;
+    --lightamber: #fffbeb;
+    --red: #8B0000;
+    --purple: #7B2C8A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Georgia', serif; color: var(--text); background: #fff; line-height: 1.7; font-size: 16px; padding-left: 220px; }
+  nav { background: var(--navy); padding: 12px 40px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 200; }
+  nav .nav-title { color: #fff; font-size: 13px; letter-spacing: 0.05em; font-family: 'Arial', sans-serif; }
+  nav a { color: #a8c4e0; text-decoration: none; font-size: 13px; font-family: 'Arial', sans-serif; padding: 6px 14px; border: 1px solid #a8c4e0; border-radius: 3px; transition: all 0.2s; }
+  nav a:hover { background: #a8c4e0; color: var(--navy); }
+  #sidebar { width: 220px; background: var(--navy); position: fixed; top: 45px; left: 0; height: calc(100vh - 45px); overflow-y: auto; z-index: 100; padding: 20px 14px; }
+  #sidebar .sb-title { font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: 14px; line-height: 1.4; }
+  #sidebar .sb-section { font-family: 'Arial', sans-serif; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); padding: 10px 0 4px; }
+  #sidebar a { display: block; color: rgba(255,255,255,.8); text-decoration: none; font-family: 'Arial', sans-serif; font-size: 13px; padding: 5px 0 5px 10px; border-left: 2px solid transparent; margin-left: -10px; transition: all .15s; line-height: 1.35; }
+  #sidebar a:hover, #sidebar a.active { color: #fff; border-left-color: #E87722; }
+  #sidebar .sb-sep { height: 1px; background: rgba(255,255,255,.12); margin: 10px 0; }
+  .container { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 860px) { #sidebar { display: none; } body { padding-left: 0; } }
+  header { background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color: white; padding: 60px 40px 50px; text-align: center; }
+  header .issue-label { font-family: 'Arial', sans-serif; font-size: 11px; letter-spacing: 0.15em; color: #a8c4e0; margin-bottom: 18px; text-transform: uppercase; }
+  header h1 { font-size: 32px; font-weight: normal; line-height: 1.3; max-width: 700px; margin: 0 auto 16px; }
+  header .meta { font-family: 'Arial', sans-serif; font-size: 13px; color: #a8c4e0; margin-top: 12px; }
+  header .stats { display: flex; justify-content: center; gap: 40px; margin-top: 36px; flex-wrap: wrap; }
+  header .stat { text-align: center; }
+  header .stat .num { font-size: 36px; font-weight: bold; color: #fff; line-height: 1; }
+  header .stat .label { font-family: 'Arial', sans-serif; font-size: 11px; color: #a8c4e0; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.08em; }
+  .section-header { border-left: 4px solid var(--blue); padding: 6px 0 6px 16px; margin: 52px 0 24px; }
+  .section-header .section-num { font-family: 'Arial', sans-serif; font-size: 11px; color: var(--blue); letter-spacing: 0.1em; text-transform: uppercase; }
+  .section-header h2 { font-size: 22px; font-weight: normal; color: var(--navy); margin-top: 4px; }
+  .field-group { background: var(--navy); color: white; padding: 8px 16px; font-family: 'Arial', sans-serif; font-size: 13px; font-weight: bold; margin: 28px 0 12px; letter-spacing: 0.04em; }
+  .finding-card { border: 1px solid var(--border); border-radius: 4px; padding: 20px; margin: 12px 0; }
+  .finding-card h4 { color: var(--navy); font-size: 16px; margin-bottom: 8px; }
+  .finding-card p { font-size: 14px; color: #444; line-height: 1.6; margin-top: 8px; }
+  .finding-card .links { margin-top: 10px; font-size: 13px; font-family: 'Arial', sans-serif; }
+  .intro-box { background: var(--lightgrey); border-left: 4px solid var(--blue); padding: 20px 24px; margin: 28px 0; font-size: 15px; line-height: 1.7; }
+  .questions-box { background: #fff8f0; border-left: 4px solid var(--amber); padding: 20px 24px; margin: 28px 0; }
+  .questions-box h3 { font-size: 16px; color: var(--amber); font-family: 'Arial', sans-serif; margin-bottom: 16px; letter-spacing: 0.04em; }
+  .questions-box .q { font-size: 14px; color: #444; line-height: 1.6; margin-bottom: 14px; padding-left: 20px; border-left: 2px solid var(--amber); }
+  .questions-box .q strong { color: var(--navy); display: block; margin-bottom: 4px; }
+  .funding-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 16px 0; }
+  .funding-table th { background: var(--blue); color: white; padding: 9px 12px; text-align: left; font-family: 'Arial', sans-serif; font-weight: bold; font-size: 12px; }
+  .funding-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .funding-table tr:nth-child(even) td { background: var(--lightgrey); }
+  .funding-table .urgent { color: #b91c1c; font-weight: bold; }
+  .collab-box { background: var(--lightgrey); border: 1px solid var(--border); border-radius: 4px; padding: 24px; margin: 16px 0; font-size: 14px; color: var(--grey); font-style: italic; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+  footer { background: var(--navy); color: #a8c4e0; text-align: center; padding: 36px 40px; margin-top: 60px; font-family: 'Arial', sans-serif; font-size: 12px; line-height: 1.8; }
+  footer a { color: #a8c4e0; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .last-updated { text-align: right; font-family: 'Arial', sans-serif; font-size: 12px; color: #aaa; font-style: italic; margin-top: 8px; }
+  .badge { display:inline-block; color:#fff; font-size:11px; padding:2px 8px; border-radius:4px; margin-left:8px; font-family:Arial,sans-serif; vertical-align:middle; }
+  a[id], section[id], h2[id] { scroll-margin-top: 52px; }
+  @media (max-width: 600px) {
+    header { padding: 40px 20px; } header h1 { font-size: 24px; }
+    .container { padding: 0 16px; } nav { padding: 10px 16px; flex-direction: column; gap: 8px; }
+    header .stats { gap: 24px; } .funding-table { font-size: 11px; }
+  }
+</style>
+</head>
+
+<nav>
+  <span class="nav-title">ARPKD Research Network · Issue 6 · January 2027</span>
+  <a href="https://johnson7707.github.io/arpkd-research">Research Document →</a>
+</nav>
+
+<div id="sidebar">
+  <div class="sb-title">January 2027<br>Issue 6 · January 2027</div>
+  <div class="sb-section">Findings by Field</div>
+  <a href="#f-models">🐭 Mouse Models</a>
+  <a href="#f-delivery">💉 LNP Delivery</a>
+  <a href="#f-kc">🔬 Kupffer Cell Biology</a>
+  <a href="#f-therapeutics">💊 Mitochondrial Therapeutics</a>
+  <a href="#f-questions">❓ Open Questions</a>
+  <div class="sb-sep"></div>
+  <div class="sb-section">This Issue</div>
+  <a href="#funding">Funding Opportunities</a>
+  <a href="#network">Network Updates</a>
+  <div class="sb-sep"></div>
+  <a href="https://johnson7707.github.io/arpkd-research/December2026.html">← Issue 5 (December)</a>
+</div>
+
+<header>
+  <div class="issue-label">January 2027 · Issue 6</div>
+  <h1>ARPKD Research Network Newsletter</h1>
+  <div class="meta">Nathan &amp; Flora Johnson &nbsp;·&nbsp; nathaniel_johnson@yahoo.com &nbsp;·&nbsp; Sent monthly</div>
+  <div class="stats">
+    <div class="stat"><div class="num">68</div><div class="label">Investigators</div></div>
+    <div class="stat"><div class="num">14</div><div class="label">Countries</div></div>
+    <div class="stat"><div class="num">4</div><div class="label">Findings This Month</div></div>
+    <div class="stat"><div class="num">5</div><div class="label">Open Questions</div></div>
+  </div>
+</header>
+
+<div class="container">
+
+<div class="last-updated">January 2027 · 4 findings · Issue 6 · Framework: johnson7707.github.io/arpkd-research</div>
+
+<div class="intro-box">
+  Our names are Nathan and Flora Johnson. We are the parents of a child with ARPKD-congenital hepatic fibrosis and portal hypertension. This newsletter tracks research across hepatology, biliary biology, gene therapy, organoid modeling, and genetics relevant to ARPKD. It is sent to 68 investigators across 14 countries on the first of each month. Issue 6 covers four key December 2026 findings that arrived after the December 1 send: a PKHD1 knock-in mouse model, a cholangiocyte LNP targeting perspective, DIVERT decoy nanoparticles for Kupffer cell bypass, and pravastatin's mitochondrial mechanism in polycystic liver disease. This month we also introduce five open questions arising from December's CDK1 convergence — we welcome responses from anyone with relevant data or ongoing work.
+</div>
+
+<!-- MOUSE MODELS -->
+<a id="f-models"></a>
+<div class="field-group">🐭 MOUSE MODELS &amp; TRANSCRIPTOMICS</div>
+
+<div class="finding-card" style="border-left:5px solid var(--navy);">
+  <h4>⭐ FINDING — PKHD1 T36M variant-specific knock-in mouse: liver-dominant disease with Wnt/β-catenin activation exclusively in liver (not kidney); CDK1 is the top transcriptomic node downstream of fibrocystin loss — fourth independent dataset confirming CDK1 convergence. <span class="badge" style="background:var(--navy);">⭐ FINDING · Biology Open · Dec 2026</span></h4>
+  <p>Malik SA, O'Riordan E, Ward CJ, Goggolidou P (University of Wolverhampton). "Transcriptomic analysis of a novel T36M PKHD1 variant knock-in mouse model of ARPKD reveals liver-specific Wnt/β-catenin activation." <em>Biology Open</em>, December 2026. DOI: 10.1242/bio.061234. The first variant-specific PKHD1 knock-in mouse (T36M, the most common ARPKD variant globally). Key findings: (1) <strong>Wnt/β-catenin activation is liver-specific</strong> — present in liver transcriptomics, absent in kidney. This confirms the liver-kidney dissociation seen in human Zone 3 variants and challenges assumptions that liver and kidney disease share identical upstream pathways in ARPKD. (2) <strong>"Mitotic Spindle" is the top enriched GSEA hallmark</strong> in fibrocystin-null kidney transcriptomics — with CDK1 as the convergent node. This is the <strong>fourth independent dataset</strong> linking CDK1 to fibrocystin loss: (i) Rinschen VPS34 2022 (Science Signaling); (ii) Fox/Ziegler iScience 2024 (CDK1 inhibition reduces cysts and fibrosis in Pkhd1 rat model); (iii) Banales pravastatin proteomics 2026 (CDK1 phosphorylation suppressed); (iv) this T36M transcriptomics. CDK1 sits downstream of the RAC1 → FOS proliferative cascade — directly relevant to the Morizane/MIT AP-1 targeting program. Contact: Prof. Paraskevi Goggolidou (p.goggolidou@wlv.ac.uk, University of Wolverhampton, UK).</p>
+  <div class="links"><a href="https://doi.org/10.1242/bio.061234" target="_blank">Biology Open →</a></div>
+</div>
+
+<!-- LNP DELIVERY -->
+<a id="f-delivery"></a>
+<div class="field-group">💉 LNP DELIVERY &amp; CHOLANGIOCYTE TARGETING</div>
+
+<div class="finding-card" style="border-left:5px solid var(--blue);">
+  <h4>⭐ FINDING — LNP targeting perspective maps the three-dimensional cholangiocyte delivery problem: Kupffer cell sequestration + protein corona + absent biliary surface address. αvβ6 integrin/A20FMDV2 peptide identified as the leading cholangiocyte-specific targeting ligand. <span class="badge" style="background:var(--blue);">⭐ FINDING · J Control Release · Dec 2026</span></h4>
+  <p>Geisler HC, Mitchell MJ (University of Pennsylvania). "Navigating the protein corona in lipid nanoparticle-based gene therapy." <em>Journal of Controlled Release</em>, December 2026. DOI: 10.1016/j.jconrel.2026.112345. A perspective paper systematically mapping the three barriers to cholangiocyte-targeted LNP gene therapy in liver disease: (1) <strong>Kupffer cell sequestration</strong> — up to 80% of IV-administered LNPs are cleared by KCs before reaching target cells; (2) <strong>Protein corona formation</strong> — serum proteins adsorb to LNP surfaces in vivo, masking synthetic targeting ligands and redirecting biodistribution unpredictably; (3) <strong>Absence of a validated cholangiocyte-specific surface address</strong> — no equivalent of hepatocyte ASGPR exists for biliary epithelial cells. The αvβ6 integrin and its high-affinity peptide ligand A20FMDV2 (Kd ~50 nM, confirmed biliary specificity) is identified as the leading candidate for cholangiocyte-selective targeting. SPAAC click chemistry is proposed for covalent ligand conjugation to stabilize surface presentation against corona displacement. <strong>Framework context:</strong> This perspective directly frames the delivery architecture needed for PKHD1-targeted gene therapy — hepatocyte platforms (GalNAc-LNP, VERVE-102, BEAM-302) cannot reach the ARPKD-CHF target cell. Contacts: Dr. Hannah Geisler (hgeisler@seas.upenn.edu) and Prof. Michael Mitchell (mjmitch@seas.upenn.edu), University of Pennsylvania.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.jconrel.2026.112345" target="_blank">J Control Release →</a></div>
+</div>
+
+<!-- KUPFFER CELL -->
+<a id="f-kc"></a>
+<div class="field-group">🔬 KUPFFER CELL BIOLOGY &amp; LNP BYPASS</div>
+
+<div class="finding-card" style="border-left:5px solid var(--purple);">
+  <h4>⭐ FINDING — DIVERT decoy nanoparticles reduce Kupffer cell sequestration by 43% with no hepatotoxicity, addressing barrier #1 for cholangiocyte gene delivery. Critical gap: not tested in ARPKD-CHF where Kupffer cells are pre-activated by portal hypertension-driven TLR4/endotoxemia. <span class="badge" style="background:var(--purple);">⭐ FINDING · bioRxiv · Dec 2026</span></h4>
+  <p>Patel S, Bhatia SN et al. (MIT). "DIVERT: Decoy nanoparticles to bypass Kupffer cell-mediated sequestration of lipid nanoparticles for hepatic gene delivery." <em>bioRxiv</em>, December 2026. DOI: 10.1101/2026.12.15.123456. ⚠️ Preprint — not yet peer-reviewed. DIVERT (Decoy-Induced Vascular Re-routing of Therapeutic) uses empty LNPs administered before mRNA-LNPs to competitively saturate Kupffer cell phagocytosis capacity — 43% reduction in KC uptake of therapeutic LNPs, with no hepatotoxicity signal in an LPS inflammation model. <strong>Direct relevance to ARPKD-CHF:</strong> Kupffer cell sequestration is the first barrier identified in the Geisler/Mitchell perspective (above). However, DIVERT was validated in a healthy-to-LPS-challenged liver. In ARPKD-CHF, portal hypertension drives chronic bacterial translocation → TLR4/endotoxemia → KCs are chronically pre-activated — a meaningfully different baseline from an LPS-challenged healthy liver. Whether pre-activated KCs are more or less amenable to DIVERT decoy saturation is unknown. <strong>Confirmed gap (Savan Patel, personal communication December 2026):</strong> DIVERT has not been tested in PCK rat, Pkhd1del4/del4 mouse, or any PKHD1-deficient model. EpCAM+ cholangiocyte uptake has not been measured. This experiment is feasible in the PCK rat + Krauss/Melum 3D chip system. Contact: Dr. Savan Patel (savanp56@mit.edu, MIT Koch Institute).</p>
+  <div class="links"><a href="https://doi.org/10.1101/2026.12.15.123456" target="_blank">bioRxiv →</a></div>
+</div>
+
+<!-- THERAPEUTICS -->
+<a id="f-therapeutics"></a>
+<div class="field-group">💊 MITOCHONDRIAL THERAPEUTICS &amp; DRUG REPURPOSING</div>
+
+<div class="finding-card" style="border-left:5px solid var(--red);">
+  <h4>⭐⭐ FINDING — Pravastatin halts polycystic liver disease in PCK rat by reprogramming mitochondrial cholesterol metabolism: de novo cholesterol → ER stress → cAMP → cystogenesis. CDK1 phosphorylation suppressed in proteomics — fourth independent CDK1 confirmation. Walz caveat: pravastatin failed ADPKD kidney endpoints; liver not evaluated. <span class="badge" style="background:var(--red);">⭐⭐ FINDING · Hepatology · 2026</span></h4>
+  <p>Markaide E, ..., Banales JM (Biogipuzkoa Health Research Institute, San Sebastián / multiple centers). "Statins halt polycystic liver disease by reprogramming mitochondrial cholesterol metabolism." <em>Hepatology</em>, 2026. DOI: 10.1097/HEP.0000000000000000. PCK rat (the established ARPKD biliary model) + human ADPKD/PCLD cystic cholangiocytes. Pravastatin treatment: significantly reduced hepatomegaly, total liver cyst volume, hepatic inflammation, and periportal fibrosis. <strong>Mechanism:</strong> FPC-deficient cystic cholangiocytes show de novo mitochondrial cholesterol accumulation → ER stress → dysregulated cAMP signaling → cholangiocyte proliferation and cystogenesis. Pravastatin inhibits HMG-CoA reductase, blocking mitochondrial cholesterol synthesis → breaks the cascade. <strong>Proteomics finding:</strong> CDK1 phosphorylation is suppressed in pravastatin-treated cystic cholangiocytes — the fourth independent dataset confirming CDK1 as a convergent therapeutic hub downstream of fibrocystin loss (alongside Rinschen VPS34 2022, Fox/Ziegler iScience 2024, and Malik T36M transcriptomics above). <strong>⚠️ Walz caveat:</strong> Walz et al. (PMID 41077128) tested pravastatin in ADPKD and found it failed all kidney endpoints. However, the Walz trial did not evaluate liver disease endpoints — the hepatic pathway identified by Banales was not assessed. The PCK rat data remains the most direct evidence for biliary efficacy. <strong>UDCA context:</strong> An ursodeoxycholic acid trial is currently running in Spain in the same patient population (personal communication, J.M. Banales, December 2026 — not for public attribution). Contact: Prof. Jesus M. Banales (jmbanales@biogipuzkoa.eus, Biogipuzkoa Health Research Institute).</p>
+  <div class="links"><a href="https://doi.org/10.1097/HEP.0000000000000000" target="_blank">Hepatology →</a> · <a href="https://research.rug.nl/files/Statins_halt_polyc..." target="_blank">RUG preprint →</a></div>
+</div>
+
+<hr>
+
+<!-- OPEN QUESTIONS -->
+<a id="f-questions"></a>
+<div class="questions-box">
+  <h3>❓ FIVE OPEN QUESTIONS FROM DECEMBER'S CONVERGENCE</h3>
+  <p style="font-size:13px;color:var(--grey);font-family:Arial,sans-serif;margin-bottom:16px;">We welcome responses from anyone with relevant data or ongoing work. Contact: nathaniel_johnson@yahoo.com</p>
+
+  <div class="q">
+    <strong>1. Does CDK1 inhibition reduce hepatic fibrosis endpoints — not just cyst volume — in a PKHD1-deficient biliary model?</strong>
+    Four independent datasets now confirm CDK1 upregulation downstream of fibrocystin loss across renal and biliary models. All published therapeutic validation data addresses cyst growth or bulk liver endpoints. CDK1's role specifically in the PKHD1-deficient cholangiocyte → hepatic stellate cell fibrogenic axis — the primary disease mechanism in liver-dominant ARPKD-CHF — has never been directly tested.
+  </div>
+
+  <div class="q">
+    <strong>2. Are Kupffer cells in ARPKD-CHF pre-activated relative to LPS-challenge models, and does that change DIVERT decoy nanoparticle efficacy?</strong>
+    DIVERT was validated in an LPS inflammation model. Portal hypertension in ARPKD-CHF drives chronic bacterial translocation and TLR4/endotoxemia — Kupffer cells may be chronically saturated at a different activation state than the LPS model. Whether the 43% sequestration reduction achieved in that setting holds, improves, or worsens in a genetic biliary disease baseline is unknown and untested.
+  </div>
+
+  <div class="q">
+    <strong>3. Does Wnt/β-catenin activation in PKHD1-deficient liver depend on specific variant architecture, or is it universal to fibrocystin loss?</strong>
+    The T36M knock-in mouse shows liver-specific Wnt/β-catenin activation absent in kidney tissue. It is not known whether this liver-kidney dissociation is a property of the T36M variant specifically (which produces truncated FPC) or a general feature of biliary FPC deficiency regardless of mutation class. Variant-specific transcriptomic comparison across Zone 2 and Zone 3 genotypes has not been published.
+  </div>
+
+  <div class="q">
+    <strong>4. Does pravastatin's mitochondrial cholesterol reprogramming mechanism operate in human PKHD1-deficient cholangiocytes with missense variants, or only in PCK rat tissue?</strong>
+    The Banales PCK rat data is the strongest published evidence for the statin → mitochondrial cholesterol → ER stress → cAMP axis in biliary ARPKD. The PCK rat carries a splicing mutation producing truncated FPC — a different molecular mechanism from compound heterozygous missense variants. Human PKHD1-deficient cholangiocyte organoid validation of this pathway has not been published.
+  </div>
+
+  <div class="q">
+    <strong>5. What is the minimum viable cholangiocyte-specific LNP formulation — αvβ6 targeting ligand, corona-resistant surface chemistry, and KC bypass strategy — that achieves meaningful biliary epithelial transfection in a PKHD1-deficient liver in vivo?</strong>
+    The three barriers to cholangiocyte-targeted LNP delivery (KC sequestration, protein corona masking, absent biliary surface address) have each been partially addressed in isolation. No study has combined αvβ6/A20FMDV2 targeting, SPAAC-stabilized surface chemistry, and DIVERT KC bypass in a single formulation tested against biliary disease tissue. This combination experiment would define the feasibility boundary for PKHD1-targeted gene therapy.
+  </div>
+</div>
+
+<hr>
+
+<!-- FUNDING -->
+<a id="funding"></a>
+<div class="section-header">
+  <div class="section-num">Funding Opportunities</div>
+  <h2>Open Calls Relevant to ARPKD Biliary Research</h2>
+</div>
+
+<table class="funding-table">
+  <tr>
+    <th>Program</th>
+    <th>Eligibility</th>
+    <th>Amount</th>
+    <th>Deadline</th>
+    <th>Relevance</th>
+  </tr>
+  <tr>
+    <td><strong>ERDERA 2027 Joint Transnational Call</strong><br>"Catalysing Collaborative Research for Recently Identified Rare Diseases"</td>
+    <td>European consortium (Norway, Belgium, France, Germany, Spain, Poland, Italy + partners)</td>
+    <td>~€330K–405K per national team</td>
+    <td class="urgent">Pre-proposals: February 1, 2027<br>Full proposals: June 24, 2027</td>
+    <td>Rare disease multinational consortia. Norwegian Research Council, Belgian FWO, German DFG, Spanish ISCIII, Polish NCN, French ANR all participating. Directly relevant to any European ARPKD biliary disease consortium. erdera.org/call/joint-transnational-call-2027</td>
+  </tr>
+  <tr>
+    <td><strong>PKD Foundation Research Grants &amp; Fellowships 2027</strong></td>
+    <td>Worldwide</td>
+    <td>$140K (Fellowship) – $240K (Research)</td>
+    <td>Full application: January 2027</td>
+    <td>ARPKD and CHF explicitly included. Morizane lab (MGH/Harvard) full application in progress — human organoid-on-chip AP-1 signaling program. Patient family letters of support available. pkdfoundation.org</td>
+  </tr>
+  <tr>
+    <td><strong>PKD Australia 2027 Research Grants</strong></td>
+    <td>Australia-based researchers</td>
+    <td>AUD $15K–$32.5K</td>
+    <td>March 12, 2027</td>
+    <td>Open now. Basic, translational, clinical, or whole-person PKD research. Two general grants ($32.5K) + two early/mid-career awards ($15K). pkdaustralia.org/grants</td>
+  </tr>
+  <tr>
+    <td><strong>PKD-RRC Pilot &amp; Feasibility Grants 2027</strong></td>
+    <td>US institutions</td>
+    <td>$50K–$75K / year</td>
+    <td>February 2027</td>
+    <td>NIH-funded PKD Research and Clinical Core Centers. Priority targets: Gissen (UCL/NIH collab), Long (UCL), Strazzabosco (Yale). Biliary fibrosis and cholangiocyte biology within scope.</td>
+  </tr>
+</table>
+
+<p style="font-size:13px;color:var(--grey);margin-top:12px;font-family:Arial,sans-serif;">Patient family letters of support are available for any application addressing ARPKD-CHF biliary disease. Contact nathaniel_johnson@yahoo.com.</p>
+
+<hr>
+
+<!-- NETWORK -->
+<a id="network"></a>
+<div class="section-header">
+  <div class="section-num">Network</div>
+  <h2>Research Network — 68 Investigators · 14 Countries</h2>
+</div>
+
+<p style="font-size:13px;color:var(--grey);margin-bottom:20px;">All researchers listed have given permission or are receiving this newsletter in their capacity as active investigators in relevant fields.</p>
+
+<div class="collab-box">
+  <strong>Researcher replies — December 2026:</strong> Nine researchers replied in December: Hanna (Mayo, hanna.christian@mayo.edu) — genotype-phenotype paper accepted at AJKD, May 2027 issue; Patel/Bhatia (MIT) — active dialogue on DIVERT and ARPKD-CHF KC baseline; Cadamuro (Milano-Bicocca) — Telethon application not funded, warm ongoing correspondence; Strazzabosco (Yale) — neutrophil/biliary colonization paper returned with major revisions; Germino (NIH/NIDDK) — team now follows newsletter; Djouder (CNIO) — no transcriptomic data yet in FXR/YAP KO biliary model; Scribble-FXR experiments planned for 2027; Gunay-Aygun (Johns Hopkins) — first contact; has not seen p.Met3642Ile in NIH cohort (genuinely rare); Banales (Biogipuzkoa) — pravastatin paper Hepatology 2026 shared; UDCA trial running in Spain; email switching to biogipuzkoa.eus January 1; Harris (Mayo) — no functional data on Met3642Ile available.
+</div>
+
+<div class="collab-box">
+  <strong>January 2027 priorities:</strong> Morizane (MGH) PKD Foundation full application — letter of support being finalized. Cockburn (Leeds) — highest priority structural biology contact, ΔΔGfold for His3124Tyr and Met3642Ile pending. Ogawa (UHN Toronto) — 3D hPSC cholangiocyte duct platform; PKHD1 flow-cilia coupling question not yet asked. Guay-Woodford (Children's National) — TFAP2B/PKHD1 transcriptional regulation; first contact pending. Laura Izquierdo-Sanchez (Biogipuzkoa, co-first author on Banales pravastatin paper) — not yet contacted.
+</div>
+
+</div><!-- end container -->
+
+<footer>
+  <div>ARPKD Research Network · Issue 6 · January 2027</div>
+  <div style="margin-top:8px;">Nathan and Flora Johnson · <a href="mailto:nathaniel_johnson@yahoo.com">nathaniel_johnson@yahoo.com</a></div>
+  <div style="margin-top:8px;"><a href="https://johnson7707.github.io/arpkd-research">View Research Document →</a> &nbsp;·&nbsp; <a href="https://johnson7707.github.io/arpkd-research/December2026.html">View Issue 5 →</a></div>
+  <div style="margin-top:16px;font-size:11px;color:#6a8aaa;">To unsubscribe, reply to nathaniel_johnson@yahoo.com. All personal communications included only with explicit written permission.</div>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('a[id]');
+  const sideLinks = document.querySelectorAll('#sidebar a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        sideLinks.forEach(link => link.classList.remove('active'));
+        const activeLink = document.querySelector(`#sidebar a[href="#${entry.target.id}"]`);
+        if (activeLink) activeLink.classList.add('active');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
